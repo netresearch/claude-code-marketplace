@@ -13,7 +13,7 @@ const FONTS = {
   heading: { family: "Netresearch OG Display, Bold", file: resolve(FONT_DIR, "netresearch-og-display-bold.ttf") },
   body: { family: "Open Sans, Regular", file: resolve(FONT_DIR, "open-sans-latin-400-normal.ttf") },
 };
-const LOGO = resolve(HERE, "../shared/site-shell/netresearch-symbol-only.svg");
+const LOGO = resolve(HERE, "../shared/site-shell/lufox-symbol-only.svg");
 
 function requiredText(value, field) {
   if (typeof value !== "string" || !value.trim()) throw new Error(`OG image requires ${field}`);
