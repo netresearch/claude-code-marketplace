@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 // SPDX-FileCopyrightText: Lufox Digital GmbH
 /**
- * Eleventy config for the Netresearch Marketplace Pages site.
+ * Eleventy config for the Lufox Marketplace Pages site.
  *
  * Drives: EN + DE landings under /en/ and /de/, paginated skill detail pages
  * at /<lang>/skills/<slug>/, sitemap.xml + robots.txt + root redirect,

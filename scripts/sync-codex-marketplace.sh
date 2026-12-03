@@ -42,7 +42,7 @@ jq '
         end) + ($source | with_entries(select(.key == "ref" or .key == "sha")));
     {
         name: .name,
-        interface: {displayName: "Netresearch Agent Skills"},
+        interface: {displayName: "Lufox Agent Skills"},
         plugins: [.plugins[] | {name: codex_name, source: (.source | codex_source), category}]
     }
     | if (.plugins | map(.name) | unique | length) != (.plugins | length) then
