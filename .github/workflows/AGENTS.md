@@ -24,7 +24,7 @@ build/deploy pipeline. Root [AGENTS.md](../../AGENTS.md) applies on top.
 | Task | Command |
 |------|---------|
 | Lint workflows locally | `actionlint .github/workflows/*.yml` |
-| Check run annotations | `gh api repos/netresearch/claude-code-marketplace/commits/<SHA>/check-runs --jq '.check_runs[] | select(.output.annotations_count > 0)'` |
+| Check run annotations | `gh api repos/lufox-digital/claude-code-marketplace/commits/<SHA>/check-runs --jq '.check_runs[] | select(.output.annotations_count > 0)'` |
 
 ## Workflow conventions
 
@@ -47,7 +47,7 @@ build/deploy pipeline. Root [AGENTS.md](../../AGENTS.md) applies on top.
 
 - Good: `uses: actions/cache@27d5ce7f107fe9357f9df03efb73ab90386fccae # v5.0.5`
 - Bad: `uses: actions/cache@v5` (mutable tag, supply-chain risk)
-- Bad: `uses: netresearch/some-workflow@<sha>` (first-party is `@main`)
+- Bad: `uses: lufox-digital/some-workflow@<sha>` (first-party is `@main`)
 
 ## Checklist (before PR)
 

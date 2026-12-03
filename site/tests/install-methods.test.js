@@ -34,8 +34,8 @@ test("the published PHP engine installs without activating Composer plugins", ()
 test("an unavailable Composer package stays unavailable while supported routes remain", () => {
   const skill = skills.find(({ slug }) => slug === "cli-tools");
   assert.equal(skill.installCommands["composer-require"], null);
-  assert.equal(skill.installCommands["composer-skills"], "composer skills:add netresearch/coding_agent_cli_toolset");
-  assert.equal(skill.installCommands.npx, "npx skills add https://github.com/netresearch/coding_agent_cli_toolset");
+  assert.equal(skill.installCommands["composer-skills"], "composer skills:add lufox-digital/coding_agent_cli_toolset");
+  assert.equal(skill.installCommands.npx, "npx skills add https://github.com/lufox-digital/coding_agent_cli_toolset");
   for (const language of ["en", "de"]) {
     assert.ok(skill.installHints["composer-require"][language].text);
     assert.equal(skill.installHints["composer-require"][language].prerequisite, null);
@@ -45,7 +45,7 @@ test("an unavailable Composer package stays unavailable while supported routes r
 test("interactive npx selection uses source skill names for bundles", () => {
   for (const [slug, repo] of [["jira-integration", "jira-skill"], ["orocommerce", "orocommerce-skill"]]) {
     assert.equal(skills.find((skill) => skill.slug === slug).installCommands.npx,
-      `npx skills add https://github.com/netresearch/${repo}`);
+      `npx skills add https://github.com/lufox-digital/${repo}`);
   }
 });
 
@@ -53,9 +53,9 @@ test("an ordinary package keeps all supported installation routes", () => {
   const skill = skills.find(({ slug }) => slug === "concourse-ci");
   assert.deepEqual(skill.installCommands, {
     "claude-code": `/plugin install concourse-ci@${marketplace.name}`,
-    npx: "npx skills add https://github.com/netresearch/concourse-ci-skill",
+    npx: "npx skills add https://github.com/lufox-digital/concourse-ci-skill",
     "composer-require": "composer require netresearch/concourse-ci-skill",
-    "composer-skills": "composer skills:add netresearch/concourse-ci-skill",
+    "composer-skills": "composer skills:add lufox-digital/concourse-ci-skill",
   });
 });
 

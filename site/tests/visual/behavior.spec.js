@@ -93,7 +93,7 @@ for (const lang of ["en", "de"]) {
     await expect(copy).toBeEnabled();
     const label = await copy.getAttribute("aria-label");
     await copy.click();
-    await expect.poll(() => page.evaluate(() => window.copiedCommand)).toBe("npx skills add https://github.com/netresearch/coding_agent_cli_toolset");
+    await expect.poll(() => page.evaluate(() => window.copiedCommand)).toBe("npx skills add https://github.com/lufox-digital/coding_agent_cli_toolset");
     await expect(copy).toHaveAttribute("aria-label", label);
     await expect(page.locator("[data-copy-status]")).not.toBeEmpty();
   });

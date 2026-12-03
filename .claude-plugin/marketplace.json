@@ -12,7 +12,7 @@
       "description": "Assess and enhance software projects for enterprise-grade security, quality, and automation. Includes supply chain security (SLSA, signing, SBOMs), quality gates, and platform-specific hardening with dynamic scoring.",
       "source": {
         "source": "github",
-        "repo": "netresearch/enterprise-readiness-skill"
+        "repo": "lufox-digital/enterprise-readiness-skill"
       },
       "category": "security"
     },
@@ -21,7 +21,7 @@
       "description": "Create and maintain TYPO3 extension documentation following official TYPO3 documentation standards. Automated extraction with priority-weighted gap analysis, RST syntax reference, TYPO3-specific directives, local rendering, validation, and Intercept deployment setup.",
       "source": {
         "source": "github",
-        "repo": "netresearch/typo3-docs-skill"
+        "repo": "lufox-digital/typo3-docs-skill"
       },
       "category": "development"
     },
@@ -30,7 +30,7 @@
       "description": "Create and manage TYPO3 extension tests with comprehensive testing infrastructure. Includes unit, functional, and acceptance testing support, PHPUnit configurations, Docker setup, CI/CD templates, and automated test generation following TYPO3 best practices.",
       "source": {
         "source": "github",
-        "repo": "netresearch/typo3-testing-skill"
+        "repo": "lufox-digital/typo3-testing-skill"
       },
       "category": "development"
     },
@@ -39,7 +39,7 @@
       "description": "Set up and manage TYPO3 development environments using DDEV. Includes DDEV configuration, local development workflows, container management, database handling, and integration with TYPO3-specific tooling.",
       "source": {
         "source": "github",
-        "repo": "netresearch/typo3-ddev-skill"
+        "repo": "lufox-digital/typo3-ddev-skill"
       },
       "category": "development",
       "value_type": "org-convention"
@@ -49,7 +49,7 @@
       "description": "Guide contributions to TYPO3 core following official contribution guidelines. Includes patch creation, Gerrit workflow, coding guidelines, testing requirements, and review processes for contributing to the TYPO3 core.",
       "source": {
         "source": "github",
-        "repo": "netresearch/typo3-core-contributions-skill"
+        "repo": "lufox-digital/typo3-core-contributions-skill"
       },
       "category": "development"
     },
@@ -58,7 +58,7 @@
       "description": "Evaluate TYPO3 extensions for conformance to official coding standards, architecture patterns, and best practices. Automated validation scripts for file structure, PSR-12 compliance, dependency injection, testing infrastructure, and priority-based conformance scoring.",
       "source": {
         "source": "github",
-        "repo": "netresearch/typo3-conformance-skill"
+        "repo": "lufox-digital/typo3-conformance-skill"
       },
       "category": "development",
       "value_type": "version-facts"
@@ -68,7 +68,7 @@
       "description": "Conformance and hardening for deployable TYPO3 v14 site/project repos (type:project + Docker/Compose): layout, Compose topology, Concourse CI, supply-chain gating (Trivy/SBOM/cosign), secret-free config, Valkey/ofelia runtime. Site/project counterpart to typo3-conformance.",
       "source": {
         "source": "github",
-        "repo": "netresearch/typo3-site-conformance-skill"
+        "repo": "lufox-digital/typo3-site-conformance-skill"
       },
       "category": "development"
     },
@@ -77,7 +77,7 @@
       "description": "Generate and maintain AGENTS.md, copilot-instructions.md, and other agent rule files. Extracts CI rules, architecture boundaries, ADRs, and GitHub rulesets. Supports Go, PHP, TYPO3, Symfony, Python, TypeScript, and skill repos.",
       "source": {
         "source": "github",
-        "repo": "netresearch/agent-rules-skill"
+        "repo": "lufox-digital/agent-rules-skill"
       },
       "category": "development"
     },
@@ -86,7 +86,7 @@
       "description": "Use when making a repo agent-ready, verifying harness consistency, checking for documentation drift, bootstrapping harness infrastructure (AGENTS.md as index, docs/ structure, CI verification, enforcement mechanisms), or auditing repo agent-readiness maturity level.",
       "source": {
         "source": "github",
-        "repo": "netresearch/agent-harness-skill"
+        "repo": "lufox-digital/agent-harness-skill"
       },
       "category": "development"
     },
@@ -95,7 +95,7 @@
       "description": "Automatic CLI tool management for coding agents. Detects missing tools from 'command not found' errors and installs via optimal package managers. 100+ tool catalog (ripgrep, fd, jq, docker, terraform, etc.), project environment auditing, batch updates across Python, Node, Rust, Go, PHP, Ruby.",
       "source": {
         "source": "github",
-        "repo": "netresearch/coding_agent_cli_toolset"
+        "repo": "lufox-digital/coding_agent_cli_toolset"
       },
       "category": "development"
     },
@@ -104,7 +104,7 @@
       "description": "Systematic TYPO3 extension upgrades to newer LTS versions with modern PHP compatibility. Extension Scanner assessment, Rector for PHP migrations, Fractor for FlexForms/TypoScript/YAML/Fluid, PHPStan, and testing setup. Version-specific guidance for v11→v12, v12→v13, and dual-compatibility.",
       "source": {
         "source": "github",
-        "repo": "netresearch/typo3-extension-upgrade-skill"
+        "repo": "lufox-digital/typo3-extension-upgrade-skill"
       },
       "category": "development"
     },
@@ -113,7 +113,7 @@
       "description": "Go (Golang) development patterns following best practices for cloud-native applications. Covers project structure, error handling, concurrency patterns, testing strategies, Docker containerization, LDAP integration, and resilience patterns. By Netresearch.",
       "source": {
         "source": "github",
-        "repo": "netresearch/go-development-skill"
+        "repo": "lufox-digital/go-development-skill"
       },
       "category": "development"
     },
@@ -122,7 +122,7 @@
       "description": "PHP 8.x modernization patterns for upgrading legacy PHP applications. Covers constructor property promotion, readonly classes, enums, attributes, generics via PHPDoc, PHPStan level 9+ compliance, and Symfony best practices. By Netresearch.",
       "source": {
         "source": "github",
-        "repo": "netresearch/php-modernization-skill"
+        "repo": "lufox-digital/php-modernization-skill"
       },
       "category": "development"
     },
@@ -131,7 +131,7 @@
       "description": "Edit PHP methods, parameters and expressions with named selectors, typed operations and SHA-256 guards. Supports multi-file batches, format-preserving output and optional canonical printing. Review diffs and run lint/project tests; syntax checks do not prove behavior.",
       "source": {
         "source": "github",
-        "repo": "netresearch/php-ast-edit-skill"
+        "repo": "lufox-digital/php-ast-edit-skill"
       },
       "category": "development"
     },
@@ -140,7 +140,7 @@
       "description": "Concurrency, retries and crashes can break invariants that ordinary tests miss. Check small finite-state models, retain counterexamples and bounds, and connect useful traces to implementation tests without claiming a whole-program proof.",
       "source": {
         "source": "github",
-        "repo": "netresearch/formal-model-checking-skill"
+        "repo": "lufox-digital/formal-model-checking-skill"
       },
       "category": "development"
     },
@@ -149,7 +149,7 @@
       "description": "Security audit patterns for PHP applications following OWASP guidelines. Covers XXE, SQL injection, XSS, CSRF detection, CVSS v3.1 scoring, and secure coding practices. By Netresearch.",
       "source": {
         "source": "github",
-        "repo": "netresearch/security-audit-skill"
+        "repo": "lufox-digital/security-audit-skill"
       },
       "category": "security",
       "value_type": "guardrail"
@@ -159,7 +159,7 @@
       "description": "CKEditor 5 development patterns for TYPO3 v12+. Covers custom plugin development, schema and conversion system, TYPO3 YAML configuration, and CKEditor 4 to 5 migration guides. By Netresearch.",
       "source": {
         "source": "github",
-        "repo": "netresearch/typo3-ckeditor5-skill"
+        "repo": "lufox-digital/typo3-ckeditor5-skill"
       },
       "category": "development"
     },
@@ -168,7 +168,7 @@
       "description": "Git workflow best practices for teams and CI/CD pipelines. Covers Git Flow, GitHub Flow, Trunk-based development, Conventional Commits, pull request workflows, and GitHub Actions integration. By Netresearch.",
       "source": {
         "source": "github",
-        "repo": "netresearch/git-workflow-skill"
+        "repo": "lufox-digital/git-workflow-skill"
       },
       "category": "development"
     },
@@ -177,7 +177,7 @@
       "description": "GitHub repository setup and platform-specific features. Branch protection, CODEOWNERS, Issues/Discussions/Projects, PR review workflows with conversation resolution, Dependabot/Renovate auto-merge, and GitHub Releases. Platform-only — CI/CD and security live in sibling skills. By Netresearch.",
       "source": {
         "source": "github",
-        "repo": "netresearch/github-project-skill"
+        "repo": "lufox-digital/github-project-skill"
       },
       "category": "development",
       "value_type": "org-convention"
@@ -187,7 +187,7 @@
       "description": "Stop coding agents losing work and corrupting branch state in git: use Jujutsu (jj) as the local change layer — reversible op-log undo, conflicts-as-data, non-interactive history surgery — while Git stays the canonical remote/PR/CI interface. Proven with evals to beat pure git for agents.",
       "source": {
         "source": "github",
-        "repo": "netresearch/jujutsu-workflow-skill"
+        "repo": "lufox-digital/jujutsu-workflow-skill"
       },
       "category": "development"
     },
@@ -196,7 +196,7 @@
       "description": "Guide for structuring Netresearch skill repositories with multi-channel distribution. Covers repository standards, composer.json configuration, release workflows, and validation scripts.",
       "source": {
         "source": "github",
-        "repo": "netresearch/skill-repo-skill"
+        "repo": "lufox-digital/skill-repo-skill"
       },
       "category": "development"
     },
@@ -205,7 +205,7 @@
       "description": "Comprehensive Jira integration with auto-detection of issue keys. Two specialized skills: jira-communication for API operations and jira-syntax for wiki markup validation and templates.",
       "source": {
         "source": "github",
-        "repo": "netresearch/jira-skill"
+        "repo": "lufox-digital/jira-skill"
       },
       "category": "workflow"
     },
@@ -214,7 +214,7 @@
       "description": "Fetch up-to-date library documentation via Context7 REST API. Lightweight alternative to Context7 MCP with no persistent context overhead. Covers 50+ libraries including React, Next.js, Vue, Express, Prisma, and more.",
       "source": {
         "source": "github",
-        "repo": "netresearch/context7-skill"
+        "repo": "lufox-digital/context7-skill"
       },
       "category": "development"
     },
@@ -223,7 +223,7 @@
       "description": "Structured data manipulation with jq, yq, dasel, and qsv. Teaches agents to use proper tools instead of grep/sed/awk on JSON, YAML, TOML, XML, and CSV files. Includes cookbook patterns for API responses, CI configs, and data pipelines.",
       "source": {
         "source": "github",
-        "repo": "netresearch/data-tools-skill"
+        "repo": "lufox-digital/data-tools-skill"
       },
       "category": "development",
       "value_type": "automation-script"
@@ -233,7 +233,7 @@
       "description": "Expert guidance for Concourse CI pipeline development, optimization, and troubleshooting. Pipeline creation, git/registry-image resources, job lifecycle hooks, YAML anchors, multi-branch pipelines with set_pipeline, oci-build-task, and gotchas like tag detection after force-push. Concourse v8.0+.",
       "source": {
         "source": "github",
-        "repo": "netresearch/concourse-ci-skill"
+        "repo": "lufox-digital/concourse-ci-skill"
       },
       "category": "devops"
     },
@@ -242,7 +242,7 @@
       "description": "Docker image development patterns for Dockerfile, docker-compose, docker-bake.hcl, and .dockerignore. Multi-stage builds, layer optimization, CI testing patterns (entrypoint bypass, DNS mocking, compose validation), Docker Bake multi-platform, Trivy scanning, network isolation. By Netresearch.",
       "source": {
         "source": "github",
-        "repo": "netresearch/docker-development-skill"
+        "repo": "lufox-digital/docker-development-skill"
       },
       "category": "devops"
     },
@@ -251,7 +251,7 @@
       "description": "Systematic project assessment against checkpoint-enabled skills with scripted verification + LLM review. Supports any project type via skill-level preconditions. CLI: /assess [--autofix] [--review] [--autoimprove]. Includes /assess:add-checkpoints to onboard new skills. By Netresearch.",
       "source": {
         "source": "github",
-        "repo": "netresearch/automated-assessment-skill"
+        "repo": "lufox-digital/automated-assessment-skill"
       },
       "category": "development"
     },
@@ -260,7 +260,7 @@
       "description": "Efficient code and file search using ripgrep, ast-grep, fd, rga, tokei, and scc. Provides tool selection guidance, targeting strategies, and progressive search refinement patterns to minimize token usage and maximize search accuracy.",
       "source": {
         "source": "github",
-        "repo": "netresearch/file-search-skill"
+        "repo": "lufox-digital/file-search-skill"
       },
       "category": "development"
     },
@@ -269,7 +269,7 @@
       "description": "Agentic Skill for Matrix chat communication. Send messages to Matrix rooms on behalf of users via access token authentication. Works with any Matrix homeserver.",
       "source": {
         "source": "github",
-        "repo": "netresearch/matrix-skill"
+        "repo": "lufox-digital/matrix-skill"
       },
       "category": "workflow"
     },
@@ -278,7 +278,7 @@
       "description": "Version-aware TypoScript, TSconfig and Fluid reference lookup with always-on best practices. Keyword search across cached documentation, 14 ready-to-use recipes, code review checklists, deprecation checks, migration guides, debugging reference. Supports TYPO3 v12, v13, and v14.",
       "source": {
         "source": "github",
-        "repo": "netresearch/typo3-typoscript-ref-skill"
+        "repo": "lufox-digital/typo3-typoscript-ref-skill"
       },
       "category": "development"
     },
@@ -287,7 +287,7 @@
       "description": "Systematic TYPO3 project instance upgrades across major LTS versions. sys_template→Site Sets migration, Bootstrap 4→5 patterns, Bootstrap Package v12–v16 breaking changes, SCSS variable injection, Docker infrastructure, database cleanup, visual review methodology with assessment checkpoints.",
       "source": {
         "source": "github",
-        "repo": "netresearch/typo3-project-upgrade-skill"
+        "repo": "lufox-digital/typo3-project-upgrade-skill"
       },
       "category": "development"
     },
@@ -296,7 +296,7 @@
       "description": "OroCommerce development guidance covering entities, datagrids, REST API, workflows, frontend, security, integration, and bundle scaffolding. By Netresearch.",
       "source": {
         "source": "github",
-        "repo": "netresearch/orocommerce-skill"
+        "repo": "lufox-digital/orocommerce-skill"
       },
       "category": "development"
     },
@@ -305,7 +305,7 @@
       "description": "Build accessible TYPO3 interfaces using WCAG 2.2 AA patterns for skip links, navigation, forms, filters, disclosures, cards, tables, language switching, reduced motion and notifications.",
       "source": {
         "source": "github",
-        "repo": "netresearch/typo3-a11y-skill"
+        "repo": "lufox-digital/typo3-a11y-skill"
       },
       "category": "development"
     },
@@ -314,7 +314,7 @@
       "description": "Vite 7 build setup for TYPO3 v13+ with vite-asset-collector, SCSS architecture with selective Bootstrap 5 imports, custom SVG optimization plugin, entrypoint-per-CE code splitting, and CSP compliance.",
       "source": {
         "source": "github",
-        "repo": "netresearch/typo3-vite-skill"
+        "repo": "lufox-digital/typo3-vite-skill"
       },
       "category": "development"
     },
@@ -323,7 +323,7 @@
       "description": "Safe, automated GitHub releases with supply chain security. Prevents dangerous gh release commands, orchestrates version bumps, signed tags, and CI-driven releases across ecosystems.",
       "source": {
         "source": "github",
-        "repo": "netresearch/github-release-skill"
+        "repo": "lufox-digital/github-release-skill"
       },
       "category": "devops"
     },
@@ -332,7 +332,7 @@
       "description": "Enforce natural German technical register in Jira tickets, internal docs and team chat. Catches English→German anglicisms (brechen, gefangen, triggern, failen) and substitutes canonical verbs (werfen, abfangen, auslösen, fehlschlagen). Accepts Denglisch loanwords. Skips commit messages.",
       "source": {
         "source": "github",
-        "repo": "netresearch/german-technical-writing-skill"
+        "repo": "lufox-digital/german-technical-writing-skill"
       },
       "category": "workflow"
     },
@@ -341,7 +341,7 @@
       "description": "Round-1 IT QA peer-review runbook: lifecycle, checklist, severity vocabulary, structured Jira comment template, edge cases, anti-patterns. Triggers on QA-status tickets, 'ready for QA' comments, and explicit IT QA / peer review / quality gate requests. Generic; defers to team-specific overrides.",
       "source": {
         "source": "github",
-        "repo": "netresearch/peer-qa-review-skill"
+        "repo": "lufox-digital/peer-qa-review-skill"
       },
       "category": "workflow"
     },
@@ -350,7 +350,7 @@
       "description": "Convert Markdown files to styled PDFs using WeasyPrint. Generic, brand-neutral default styling with --css override for branded output.",
       "source": {
         "source": "github",
-        "repo": "netresearch/markdown-to-pdf-skill"
+        "repo": "lufox-digital/markdown-to-pdf-skill"
       },
       "category": "document"
     },
@@ -359,7 +359,7 @@
       "description": "Generic effort model for TYPO3 LTS upgrades: per-version risk multipliers (v14 Fluid 5 strict VHs, HashService removal, TSFE removal, asset-pipeline removal), breaking-change baselines, compatibility matrix, Rector coverage adjustments, 7-phase assessment workflow. Pair with team history.",
       "source": {
         "source": "github",
-        "repo": "netresearch/typo3-upgrade-effort-model-skill"
+        "repo": "lufox-digital/typo3-upgrade-effort-model-skill"
       },
       "category": "development"
     },
@@ -368,7 +368,7 @@
       "description": "LLM-driven session retrospection. Detects friction in agent sessions (mechanical pre-pass + LLM inference + cross-session) and materializes approved learnings into user memory, project rules, skill PRs, checkpoints, or harness artifacts. Commands: /retro, /retro outcome, /retro audit.",
       "source": {
         "source": "github",
-        "repo": "netresearch/retro-skill"
+        "repo": "lufox-digital/retro-skill"
       },
       "category": "productivity",
       "value_type": "failure-patterns"

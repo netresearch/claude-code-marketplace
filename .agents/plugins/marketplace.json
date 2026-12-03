@@ -8,7 +8,7 @@
       "name": "enterprise-readiness",
       "source": {
         "source": "url",
-        "url": "https://github.com/netresearch/enterprise-readiness-skill.git"
+        "url": "https://github.com/lufox-digital/enterprise-readiness-skill.git"
       },
       "category": "security"
     },
@@ -16,7 +16,7 @@
       "name": "typo3-docs",
       "source": {
         "source": "url",
-        "url": "https://github.com/netresearch/typo3-docs-skill.git"
+        "url": "https://github.com/lufox-digital/typo3-docs-skill.git"
       },
       "category": "development"
     },
@@ -24,7 +24,7 @@
       "name": "typo3-testing",
       "source": {
         "source": "url",
-        "url": "https://github.com/netresearch/typo3-testing-skill.git"
+        "url": "https://github.com/lufox-digital/typo3-testing-skill.git"
       },
       "category": "development"
     },
@@ -32,7 +32,7 @@
       "name": "typo3-ddev",
       "source": {
         "source": "url",
-        "url": "https://github.com/netresearch/typo3-ddev-skill.git"
+        "url": "https://github.com/lufox-digital/typo3-ddev-skill.git"
       },
       "category": "development"
     },
@@ -40,7 +40,7 @@
       "name": "typo3-core-contributions",
       "source": {
         "source": "url",
-        "url": "https://github.com/netresearch/typo3-core-contributions-skill.git"
+        "url": "https://github.com/lufox-digital/typo3-core-contributions-skill.git"
       },
       "category": "development"
     },
@@ -48,7 +48,7 @@
       "name": "typo3-conformance",
       "source": {
         "source": "url",
-        "url": "https://github.com/netresearch/typo3-conformance-skill.git"
+        "url": "https://github.com/lufox-digital/typo3-conformance-skill.git"
       },
       "category": "development"
     },
@@ -56,7 +56,7 @@
       "name": "typo3-site-conformance",
       "source": {
         "source": "url",
-        "url": "https://github.com/netresearch/typo3-site-conformance-skill.git"
+        "url": "https://github.com/lufox-digital/typo3-site-conformance-skill.git"
       },
       "category": "development"
     },
@@ -64,7 +64,7 @@
       "name": "agent-rules",
       "source": {
         "source": "url",
-        "url": "https://github.com/netresearch/agent-rules-skill.git"
+        "url": "https://github.com/lufox-digital/agent-rules-skill.git"
       },
       "category": "development"
     },
@@ -72,7 +72,7 @@
       "name": "agent-harness",
       "source": {
         "source": "url",
-        "url": "https://github.com/netresearch/agent-harness-skill.git"
+        "url": "https://github.com/lufox-digital/agent-harness-skill.git"
       },
       "category": "development"
     },
@@ -80,7 +80,7 @@
       "name": "cli-tools",
       "source": {
         "source": "url",
-        "url": "https://github.com/netresearch/coding_agent_cli_toolset.git"
+        "url": "https://github.com/lufox-digital/coding_agent_cli_toolset.git"
       },
       "category": "development"
     },
@@ -88,7 +88,7 @@
       "name": "typo3-extension-upgrade",
       "source": {
         "source": "url",
-        "url": "https://github.com/netresearch/typo3-extension-upgrade-skill.git"
+        "url": "https://github.com/lufox-digital/typo3-extension-upgrade-skill.git"
       },
       "category": "development"
     },
@@ -96,7 +96,7 @@
       "name": "go-development",
       "source": {
         "source": "url",
-        "url": "https://github.com/netresearch/go-development-skill.git"
+        "url": "https://github.com/lufox-digital/go-development-skill.git"
       },
       "category": "development"
     },
@@ -104,7 +104,7 @@
       "name": "php-modernization",
       "source": {
         "source": "url",
-        "url": "https://github.com/netresearch/php-modernization-skill.git"
+        "url": "https://github.com/lufox-digital/php-modernization-skill.git"
       },
       "category": "development"
     },
@@ -112,7 +112,7 @@
       "name": "php-structured-edit",
       "source": {
         "source": "url",
-        "url": "https://github.com/netresearch/php-ast-edit-skill.git"
+        "url": "https://github.com/lufox-digital/php-ast-edit-skill.git"
       },
       "category": "development"
     },
@@ -120,7 +120,7 @@
       "name": "formal-model-checking",
       "source": {
         "source": "url",
-        "url": "https://github.com/netresearch/formal-model-checking-skill.git"
+        "url": "https://github.com/lufox-digital/formal-model-checking-skill.git"
       },
       "category": "development"
     },
@@ -128,7 +128,7 @@
       "name": "security-audit",
       "source": {
         "source": "url",
-        "url": "https://github.com/netresearch/security-audit-skill.git"
+        "url": "https://github.com/lufox-digital/security-audit-skill.git"
       },
       "category": "security"
     },
@@ -136,7 +136,7 @@
       "name": "typo3-ckeditor5",
       "source": {
         "source": "url",
-        "url": "https://github.com/netresearch/typo3-ckeditor5-skill.git"
+        "url": "https://github.com/lufox-digital/typo3-ckeditor5-skill.git"
       },
       "category": "development"
     },
@@ -144,7 +144,7 @@
       "name": "git-workflow",
       "source": {
         "source": "url",
-        "url": "https://github.com/netresearch/git-workflow-skill.git"
+        "url": "https://github.com/lufox-digital/git-workflow-skill.git"
       },
       "category": "development"
     },
@@ -152,7 +152,7 @@
       "name": "github-project",
       "source": {
         "source": "url",
-        "url": "https://github.com/netresearch/github-project-skill.git"
+        "url": "https://github.com/lufox-digital/github-project-skill.git"
       },
       "category": "development"
     },
@@ -160,7 +160,7 @@
       "name": "jujutsu-workflow",
       "source": {
         "source": "url",
-        "url": "https://github.com/netresearch/jujutsu-workflow-skill.git"
+        "url": "https://github.com/lufox-digital/jujutsu-workflow-skill.git"
       },
       "category": "development"
     },
@@ -168,7 +168,7 @@
       "name": "skill-repo",
       "source": {
         "source": "url",
-        "url": "https://github.com/netresearch/skill-repo-skill.git"
+        "url": "https://github.com/lufox-digital/skill-repo-skill.git"
       },
       "category": "development"
     },
@@ -176,7 +176,7 @@
       "name": "jira",
       "source": {
         "source": "url",
-        "url": "https://github.com/netresearch/jira-skill.git"
+        "url": "https://github.com/lufox-digital/jira-skill.git"
       },
       "category": "workflow"
     },
@@ -184,7 +184,7 @@
       "name": "context7",
       "source": {
         "source": "url",
-        "url": "https://github.com/netresearch/context7-skill.git"
+        "url": "https://github.com/lufox-digital/context7-skill.git"
       },
       "category": "development"
     },
@@ -192,7 +192,7 @@
       "name": "data-tools",
       "source": {
         "source": "url",
-        "url": "https://github.com/netresearch/data-tools-skill.git"
+        "url": "https://github.com/lufox-digital/data-tools-skill.git"
       },
       "category": "development"
     },
@@ -200,7 +200,7 @@
       "name": "concourse-ci",
       "source": {
         "source": "url",
-        "url": "https://github.com/netresearch/concourse-ci-skill.git"
+        "url": "https://github.com/lufox-digital/concourse-ci-skill.git"
       },
       "category": "devops"
     },
@@ -208,7 +208,7 @@
       "name": "docker-development",
       "source": {
         "source": "url",
-        "url": "https://github.com/netresearch/docker-development-skill.git"
+        "url": "https://github.com/lufox-digital/docker-development-skill.git"
       },
       "category": "devops"
     },
@@ -216,7 +216,7 @@
       "name": "automated-assessment",
       "source": {
         "source": "url",
-        "url": "https://github.com/netresearch/automated-assessment-skill.git"
+        "url": "https://github.com/lufox-digital/automated-assessment-skill.git"
       },
       "category": "development"
     },
@@ -224,7 +224,7 @@
       "name": "file-search",
       "source": {
         "source": "url",
-        "url": "https://github.com/netresearch/file-search-skill.git"
+        "url": "https://github.com/lufox-digital/file-search-skill.git"
       },
       "category": "development"
     },
@@ -232,7 +232,7 @@
       "name": "matrix-communication",
       "source": {
         "source": "url",
-        "url": "https://github.com/netresearch/matrix-skill.git"
+        "url": "https://github.com/lufox-digital/matrix-skill.git"
       },
       "category": "workflow"
     },
@@ -240,7 +240,7 @@
       "name": "typo3-typoscript-ref",
       "source": {
         "source": "url",
-        "url": "https://github.com/netresearch/typo3-typoscript-ref-skill.git"
+        "url": "https://github.com/lufox-digital/typo3-typoscript-ref-skill.git"
       },
       "category": "development"
     },
@@ -248,7 +248,7 @@
       "name": "typo3-project-upgrade",
       "source": {
         "source": "url",
-        "url": "https://github.com/netresearch/typo3-project-upgrade-skill.git"
+        "url": "https://github.com/lufox-digital/typo3-project-upgrade-skill.git"
       },
       "category": "development"
     },
@@ -256,7 +256,7 @@
       "name": "orocommerce-skills",
       "source": {
         "source": "url",
-        "url": "https://github.com/netresearch/orocommerce-skill.git"
+        "url": "https://github.com/lufox-digital/orocommerce-skill.git"
       },
       "category": "development"
     },
@@ -264,7 +264,7 @@
       "name": "typo3-a11y",
       "source": {
         "source": "url",
-        "url": "https://github.com/netresearch/typo3-a11y-skill.git"
+        "url": "https://github.com/lufox-digital/typo3-a11y-skill.git"
       },
       "category": "development"
     },
@@ -272,7 +272,7 @@
       "name": "typo3-vite",
       "source": {
         "source": "url",
-        "url": "https://github.com/netresearch/typo3-vite-skill.git"
+        "url": "https://github.com/lufox-digital/typo3-vite-skill.git"
       },
       "category": "development"
     },
@@ -280,7 +280,7 @@
       "name": "github-release",
       "source": {
         "source": "url",
-        "url": "https://github.com/netresearch/github-release-skill.git"
+        "url": "https://github.com/lufox-digital/github-release-skill.git"
       },
       "category": "devops"
     },
@@ -288,7 +288,7 @@
       "name": "german-technical-writing",
       "source": {
         "source": "url",
-        "url": "https://github.com/netresearch/german-technical-writing-skill.git"
+        "url": "https://github.com/lufox-digital/german-technical-writing-skill.git"
       },
       "category": "workflow"
     },
@@ -296,7 +296,7 @@
       "name": "peer-qa-review",
       "source": {
         "source": "url",
-        "url": "https://github.com/netresearch/peer-qa-review-skill.git"
+        "url": "https://github.com/lufox-digital/peer-qa-review-skill.git"
       },
       "category": "workflow"
     },
@@ -304,7 +304,7 @@
       "name": "markdown-to-pdf",
       "source": {
         "source": "url",
-        "url": "https://github.com/netresearch/markdown-to-pdf-skill.git"
+        "url": "https://github.com/lufox-digital/markdown-to-pdf-skill.git"
       },
       "category": "document"
     },
@@ -312,7 +312,7 @@
       "name": "typo3-upgrade-effort-model",
       "source": {
         "source": "url",
-        "url": "https://github.com/netresearch/typo3-upgrade-effort-model-skill.git"
+        "url": "https://github.com/lufox-digital/typo3-upgrade-effort-model-skill.git"
       },
       "category": "development"
     },
@@ -320,7 +320,7 @@
       "name": "retro",
       "source": {
         "source": "url",
-        "url": "https://github.com/netresearch/retro-skill.git"
+        "url": "https://github.com/lufox-digital/retro-skill.git"
       },
       "category": "productivity"
     }

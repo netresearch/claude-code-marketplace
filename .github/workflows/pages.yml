@@ -21,7 +21,7 @@ jobs:
   # download that artifact instead of rebuilding. GITHUB_TOKEN is exposed to
   # the build phase for fetch:readmes.
   build:
-    uses: netresearch/.github/.github/workflows/pages-build.yml@main
+    uses: lufox-digital/.github/.github/workflows/pages-build.yml@main
     permissions:
       contents: read
     with:
@@ -42,7 +42,7 @@ jobs:
 
   lighthouse:
     needs: build
-    uses: netresearch/.github/.github/workflows/lighthouse.yml@main
+    uses: lufox-digital/.github/.github/workflows/lighthouse.yml@main
     permissions:
       contents: read
     with:
@@ -51,7 +51,7 @@ jobs:
 
   visual-regression:
     needs: build
-    uses: netresearch/.github/.github/workflows/playwright-visual.yml@main
+    uses: lufox-digital/.github/.github/workflows/playwright-visual.yml@main
     permissions:
       contents: read
     with:
@@ -65,7 +65,7 @@ jobs:
   deploy:
     needs: [build, lighthouse, visual-regression]
     if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
-    uses: netresearch/.github/.github/workflows/pages-deploy.yml@main
+    uses: lufox-digital/.github/.github/workflows/pages-deploy.yml@main
     permissions:
       pages: write
       id-token: write

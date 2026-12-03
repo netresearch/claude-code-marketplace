@@ -44,7 +44,7 @@ permissions: {}
 
 jobs:
   codeql:
-    uses: netresearch/.github/.github/workflows/codeql.yml@main
+    uses: lufox-digital/.github/.github/workflows/codeql.yml@main
     permissions:
       actions: read
       contents: read
