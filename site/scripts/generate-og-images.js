@@ -12,7 +12,7 @@ const FONT_DIR = resolve(HERE, "../shared/fonts");
 // Pango names come from each file's own name table; see ../shared/fonts/README.md.
 const FONTS = {
   heading: { family: "Manrope ExtraLight, Bold", file: resolve(FONT_DIR, "manrope-latin-700-normal.ttf") },
-  body: { family: "IBM Plex Sans, Regular", file: resolve(FONT_DIR, "ibm-plex-sans-latin-400-normal.ttf") },
+  body: { family: "Lufox OG Text, Regular", file: resolve(FONT_DIR, "lufox-og-text-regular.ttf") },
 };
 const LOGO = resolve(HERE, "../shared/logos/lufox_horizontal_schwarz-blau.svg");
 // Lufox palette (lufox-branding colors.md): surface-100, ink, ink-muted, line, brand blue.

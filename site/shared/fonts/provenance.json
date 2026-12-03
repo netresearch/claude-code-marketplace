@@ -1,5 +1,5 @@
 {
-  "conversion": "TTFont(source, recalcBBoxes=False, recalcTimestamp=False); flavor=None; save(output, reorderTables=False)",
+  "conversion": "TTFont(source, recalcBBoxes=False, recalcTimestamp=False); rename the primary names of a font whose license reserves a name; flavor=None; save(output, reorderTables=False)",
   "tools": {
     "fonttools": "4.63.0",
     "brotli": "1.2.1"
@@ -18,6 +18,9 @@
       "outputSha256": "8ee6942852da7118a601ebb3c8f529964b4b202daf3d51ff33305640e2bb1a64",
       "license": "manrope-OFL.txt",
       "licenseSha256": "d826ab6583b12c26807d8716a545bdbbb672df04f48608a364ba9efdbe501c30",
+      "licenseSource": "src/assets/fonts/manrope-OFL.txt (the @fontsource/manrope package license)",
+      "attribution": "The Manrope Project Authors",
+      "reservedFontNames": [],
       "names": {
         "1": [
           "Manrope ExtraLight"
@@ -57,25 +60,30 @@
     {
       "source": "../../src/assets/fonts/ibm-plex-sans-latin-400-normal.woff2",
       "sourceSha256": "3b646991d30055a93a4ecc499713d4347953a74a947ecab435ab72070cbdab0e",
-      "output": "ibm-plex-sans-latin-400-normal.ttf",
-      "outputSha256": "6807ff542bea524586e0c5bbdb7a37617070262bb223a4b418cf8c8f95a7f77d",
+      "output": "lufox-og-text-regular.ttf",
+      "outputSha256": "12a04a17ca7fab454354a891accc74ffe8dbfe7118b10a5e4732dbe9904d87c4",
       "license": "ibm-plex-sans-OFL.txt",
-      "licenseSha256": "d0283623ef57e722fd0eb688a8041589670c608ab780cd3612d06ba6f153d3fd",
+      "licenseSha256": "7e6b2818edbd8f6a01ae80641cc8f16a51080d08fb4e532be3a0b6f74adb07da",
+      "licenseSource": "https://github.com/IBM/plex/blob/2d89ed6610c5e67b148f7bce6768e65c4abef979/LICENSE.txt",
+      "attribution": "IBM Corp.",
+      "reservedFontNames": [
+        "Plex"
+      ],
       "names": {
         "1": [
-          "IBM Plex Sans"
+          "Lufox OG Text"
         ],
         "2": [
           "Regular"
         ],
         "3": [
-          "3.201;IBM;IBMPlexSans-Regular"
+          "Lufox OG Text Regular;3.201"
         ],
         "4": [
-          "IBM Plex Sans Regular"
+          "Lufox OG Text Regular"
         ],
         "6": [
-          "IBMPlexSans-Regular"
+          "LufoxOGText-Regular"
         ]
       },
       "sourceNames": {
@@ -99,8 +107,8 @@
     }
   ],
   "reservedNamePolicy": {
-    "reservedFontNames": [],
-    "reason": "Neither license file declares a Reserved Font Name, so the derived containers keep their original names. A source whose license reserves a name gets distinct primary names in its derivative.",
+    "displayFamily": "Lufox OG Text",
+    "reason": "The IBM Plex license reserves the name Plex. Equivalence to the committed Latin subset does not establish equivalence to the copyright holder's Original Version. The build derivative uses distinct primary names while preserving original attribution and OFL notices. The Manrope license reserves no name, so its derivative keeps the source names.",
     "guidance": "https://openfontlicense.org/ofl-faq/",
     "sections": [
       "2.2",
