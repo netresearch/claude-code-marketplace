@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// SPDX-FileCopyrightText: Netresearch DTT GmbH
+// SPDX-FileCopyrightText: Lufox Digital GmbH
 /**
  * Resolve a skill slug to its human-readable display name.
  *

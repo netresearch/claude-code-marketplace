@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// SPDX-FileCopyrightText: Netresearch DTT GmbH
+// SPDX-FileCopyrightText: Lufox Digital GmbH
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
