@@ -4,40 +4,39 @@
 # Build fonts for social images
 
 These TrueType files contain the glyphs from the site's self-hosted WOFF2 files
-in `src/assets/fonts/`. Sharp's bundled text renderer silently falls back when
+in `src/assets/fonts/`: Manrope 700 for headings and IBM Plex Sans 400 for
+text, the Lufox fonts. Sharp's bundled text renderer silently falls back when
 given those WOFF2 files. The generator uses the derived TTF containers instead;
 this directory is outside the public asset passthrough.
 
-The one-time conversion used FontTools 4.60.1 and Brotli 1.2.0. Neither is a
+The one-time conversion used FontTools 4.63.0 and Brotli 1.2.1. Neither is a
 build or runtime dependency. The conversion was:
 
 ```python
 from fontTools.ttLib import TTFont
 
 font = TTFont(source, recalcBBoxes=False, recalcTimestamp=False)
-# For the display derivative, rename primary name-table records before saving.
-# See provenance.json for the exact source and replacement names.
 font.flavor = None
 font.save(output, reorderTables=False)
 ```
 
-`provenance.json` records the input/output SHA-256 values, original internal
-font names, glyph counts and license checksums. Glyph order, every decomposed
-glyph outline, Unicode character mapping and horizontal metrics were compared
-after conversion and are unchanged.
-The build-only display derivative is named **Netresearch OG Display**, subfamily
-`Bold`, and stored as `netresearch-og-display-bold.ttf`. Its primary family,
-unique identifier, full name and PostScript name were changed; the original
-source names remain documented in `sourceNames` in `provenance.json`. Its Pango
-description is `Netresearch OG Display, Bold`.
+`provenance.json` records the input/output SHA-256 values, internal font names,
+glyph counts and license checksums. Glyph order, every decomposed glyph outline,
+Unicode character mapping and horizontal metrics were compared after conversion
+and are unchanged.
 
-The source license reserves the name Raleway. Comparing the derivative with the
-committed Latin subset establishes unchanged outlines and metrics for that
-subset; it does not establish functional equivalence to the copyright holder's
-Original Version. The build derivative therefore uses distinct primary names,
-following the [OFL FAQ, sections 2.2, 2.8 and 5.3](https://openfontlicense.org/ofl-faq/).
+The internal names are those of the source files. The Manrope WOFF2 is an
+instance of the variable font and calls itself `Manrope ExtraLight`, subfamily
+`Bold`; its Pango description is therefore `Manrope ExtraLight, Bold`. IBM Plex
+Sans is `IBM Plex Sans, Regular`.
 
-Both fonts retain their original SIL Open Font License 1.1 notices, copied beside
-the derived containers as `raleway-OFL.txt` and `open-sans-OFL.txt`. The original
-copyright, attribution and license records remain unchanged. No glyph outlines
-or metrics were edited, and the canonical public WOFF2 files are unchanged.
+Neither license file declares a Reserved Font Name, so the derived containers
+keep their original names (see the [OFL FAQ, sections 2.2, 2.8 and 5.3](https://openfontlicense.org/ofl-faq/)
+for when a derivative must be renamed). Both fonts retain their original SIL Open
+Font License 1.1 notices, copied beside the derived containers as
+`manrope-OFL.txt` and `ibm-plex-sans-OFL.txt`. No glyph outlines or metrics were
+edited, and the canonical public WOFF2 files are unchanged.
+
+The social images also use the Lufox horizontal logo
+`../logos/lufox_horizontal_schwarz-blau.svg`, a byte copy of the file of the same
+name in the lufox-branding skill (`assets/logos/`).

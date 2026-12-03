@@ -72,21 +72,37 @@ test("bundled build fonts retain their recorded bytes and actually replace fallb
     const family = font.names["1"][0];
     const style = font.names["2"][0];
     const fontfile = fileURLToPath(new URL(font.output, fontsDirectory));
-    const text = "Netresearch ÄÖÜ 0123";
+    const text = "Lufox ÄÖÜ 0123";
     const actual = await sharp({ text: { text, font: `${family}, ${style} 60`, fontfile, rgba: true } }).png().toBuffer();
     const fallback = await sharp({ text: { text, font: "Missing-Font-Control 60", rgba: true } }).png().toBuffer();
     assert.notDeepEqual(actual, fallback, font.output + " silently used fallback glyphs");
   }
 });
 
-test("the converted display font uses an unreserved primary name while retaining original attribution", () => {
+test("each converted font keeps its license's reserved names out of the primary names and retains its attribution", () => {
   const fontsDirectory = new URL("../shared/fonts/", import.meta.url);
   const provenance = JSON.parse(readFileSync(new URL("provenance.json", fontsDirectory), "utf8"));
-  const display = provenance.fonts.find((font) => font.source.includes("raleway"));
-  const records = fontNameRecords(readFileSync(new URL(display.output, fontsDirectory)));
   const primaryIds = new Set([1, 3, 4, 6, 16, 18, 21, 25]);
-  assert.ok(records.filter(({ id }) => primaryIds.has(id)).every(({ value }) => !/raleway/i.test(value)));
-  assert.ok(records.some(({ id, value }) => id === 1 && value === "Netresearch OG Display"));
-  assert.ok(records.some(({ id, value }) => id === 0 && value.includes("The Raleway Project Authors")));
-  assert.match(readFileSync(new URL(display.license, fontsDirectory), "utf8"), /Reserved Font Name "Raleway"/);
+  assert.deepEqual(provenance.fonts.map((font) => font.output).sort(), ["ibm-plex-sans-latin-400-normal.ttf", "manrope-latin-700-normal.ttf"]);
+  for (const font of provenance.fonts) {
+    const records = fontNameRecords(readFileSync(new URL(font.output, fontsDirectory)));
+    const license = readFileSync(new URL(font.license, fontsDirectory), "utf8");
+    assert.equal(createHash("sha256").update(license).digest("hex"), font.licenseSha256, font.license);
+    const reserved = [...license.matchAll(/Reserved Font Names? "([^"]+)"/g)].map((match) => match[1]);
+    assert.deepEqual(reserved, provenance.reservedNamePolicy.reservedFontNames, font.license + " reserved names");
+    for (const name of reserved) {
+      assert.ok(records.filter(({ id }) => primaryIds.has(id)).every(({ value }) => !value.includes(name)), font.output + " uses " + name);
+    }
+    assert.ok(records.some(({ id, value }) => id === 1 && value === font.names["1"][0]), font.output + " family");
+    const copyright = license.split("\n")[0].split(" (")[0].split(".")[0];
+    assert.ok(records.some(({ id, value }) => id === 0 && value.includes(copyright)), font.output + " attribution");
+  }
+});
+
+test("social cards use the Lufox fonts and logo, without a gradient", () => {
+  const source = readFileSync(new URL("../scripts/generate-og-images.js", import.meta.url), "utf8");
+  assert.match(source, /manrope-latin-700-normal\.ttf/);
+  assert.match(source, /ibm-plex-sans-latin-400-normal\.ttf/);
+  assert.match(source, /lufox_horizontal_schwarz-blau\.svg/);
+  assert.doesNotMatch(source, /Gradient/);
 });

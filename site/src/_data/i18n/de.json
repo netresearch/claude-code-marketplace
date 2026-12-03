@@ -2,7 +2,7 @@
   "nav": {
     "home": "Skill-Katalog",
     "skills": "Skills",
-    "about": "Über Netresearch",
+    "about": "Über Lufox",
     "switchLang": "English",
     "skipToContent": "Zum Inhalt springen",
     "breadcrumbLabel": "Seitenpfad"
@@ -12,7 +12,7 @@
     "lead": "Finde Skill-Pakete für deinen Stack. Vergleiche Voraussetzungen und installiere gezielt, was du brauchst.",
     "primaryCta": "Registrierungsbefehl kopieren",
     "secondaryCta": "Skills ansehen",
-    "eyebrow": "Agent Skills von Netresearch"
+    "eyebrow": "Agent Skills von Lufox"
   },
   "problem": {
     "h2": "Dein Projekt braucht mehr als allgemeine Codevorschläge",
@@ -115,8 +115,8 @@
     "lead": "Ob Extension, Website, Pipeline oder Review: Die Gruppen führen zu passenden Paketen. Auf den Detailseiten findest du den jeweiligen Umfang und die Voraussetzungen."
   },
   "story": {
-    "h2": "Von Netresearch veröffentlicht",
-    "body1": "Die Netresearch DTT GmbH veröffentlicht Agent Skills für TYPO3, Softwareentwicklung und Teamabläufe. Jeder Eintrag führt zum Repository, in dem die Anweisungen und Werkzeuge gepflegt werden.",
+    "h2": "Von Lufox veröffentlicht",
+    "body1": "Die Lufox Digital GmbH veröffentlicht Agent Skills für TYPO3, Softwareentwicklung und Teamabläufe. Jeder Eintrag führt zum Repository, in dem die Anweisungen und Werkzeuge gepflegt werden.",
     "body2": "Das Quell-README beschreibt das jeweilige Paket. Prüfe dort die Werkzeuge, Zugriffsrechte und Installationshinweise für dein Projekt."
   },
   "howItWorks": {
@@ -150,7 +150,7 @@
     }
   },
   "footer": {
-    "maintained": "Gepflegt von der Netresearch DTT GmbH, Leipzig.",
+    "maintained": "Gepflegt von der Lufox Digital GmbH, Leipzig.",
     "license": "Marketplace-Katalog: MIT. Für Skills gilt die Lizenz des jeweiligen Quell-Repositories.",
     "licenseLink": "Lizenz",
     "commitsLink": "Letzte Änderungen"
@@ -193,7 +193,7 @@
     "requirementsCoverage": "Angaben aus der Quelldokumentation"
   },
   "notFound": {
-    "title": "Seite nicht gefunden — Netresearch Skills Marketplace",
+    "title": "Seite nicht gefunden — Lufox Skills Marketplace",
     "description": "Diese Adresse existiert nicht. Der Skill-Katalog ist auf Deutsch und Englisch verfügbar.",
     "heading": "Seite nicht gefunden",
     "lead": "Diese Adresse existiert nicht. Im Katalog findest du die verfügbaren Pakete.",

@@ -9,11 +9,15 @@ import sharp from "sharp";
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const FONT_DIR = resolve(HERE, "../shared/fonts");
+// Pango names come from each file's own name table; see ../shared/fonts/README.md.
 const FONTS = {
-  heading: { family: "Netresearch OG Display, Bold", file: resolve(FONT_DIR, "netresearch-og-display-bold.ttf") },
-  body: { family: "Open Sans, Regular", file: resolve(FONT_DIR, "open-sans-latin-400-normal.ttf") },
+  heading: { family: "Manrope ExtraLight, Bold", file: resolve(FONT_DIR, "manrope-latin-700-normal.ttf") },
+  body: { family: "IBM Plex Sans, Regular", file: resolve(FONT_DIR, "ibm-plex-sans-latin-400-normal.ttf") },
 };
-const LOGO = resolve(HERE, "../shared/site-shell/lufox-symbol-only.svg");
+const LOGO = resolve(HERE, "../shared/logos/lufox_horizontal_schwarz-blau.svg");
+// Lufox palette (lufox-branding colors.md): surface-100, ink, ink-muted, line, brand blue.
+const INK = "#15171C";
+const INK_MUTED = "#3D4048";
 
 function requiredText(value, field) {
   if (typeof value !== "string" || !value.trim()) throw new Error(`OG image requires ${field}`);
@@ -92,36 +96,30 @@ async function fitText(value, { font, size, minSize = size, width, height, color
 }
 
 const BACKGROUND = Buffer.from(`<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630">
-  <defs><linearGradient id="petrol" x2="1" y2="1"><stop stop-color="#15585E"/><stop offset="1" stop-color="#0A5057"/></linearGradient></defs>
-  <rect width="1200" height="630" fill="url(#petrol)"/>
-  <g fill="none" stroke="#B7E2E5" stroke-opacity=".13" stroke-width="2">
-    <rect x="1020" y="195" width="350" height="350" rx="18"/>
-    <rect x="1052" y="227" width="286" height="286" rx="14"/>
-    <rect x="1084" y="259" width="222" height="222" rx="10"/>
-  </g>
-  <rect x="64" y="44" width="84" height="84" rx="12" fill="#FFF"/>
-  <circle cx="69" cy="181" r="5" fill="#FF4D00"/>
-  <path d="M64 560H1136" stroke="#FFF" stroke-opacity=".2"/>
+  <rect width="1200" height="630" fill="#F5F3EE"/>
+  <rect width="1200" height="10" fill="#2563EB"/>
+  <path d="M300.5 52V100" stroke="#15171C" stroke-opacity=".12"/>
+  <rect x="64" y="164" width="12" height="12" rx="2" fill="#2563EB"/>
+  <path d="M64 560H1136" stroke="#15171C" stroke-opacity=".12"/>
 </svg>`);
 let logo;
 
 export async function renderCard(card) {
-  // The head fills its viewBox: fit it whole, at the share of the tile the site header gives it (30.8 of 48px).
-  logo ||= sharp(LOGO).resize(54, 54, { fit: "contain", background: { r: 0, g: 0, b: 0, alpha: 0 } }).png().toBuffer();
-  const overlays = [{ input: await logo, left: 79, top: 59 }];
+  // Horizontal logo at 52px height (about 208px wide), as on the hub's social images.
+  logo ||= sharp(LOGO).resize({ height: 52 }).png().toBuffer();
+  const overlays = [{ input: await logo, left: 64, top: 50 }];
   const layout = [];
-  async function add(name, text, { left, top, maxWidth, maxHeight, font, size, minSize = size, color = "#FFFFFF" }) {
+  async function add(name, text, { left, top, maxWidth, maxHeight, font, size, minSize = size, color = INK }) {
     const layer = await fitText(text, { font, size, minSize, width: maxWidth, height: maxHeight, color });
     overlays.push({ input: layer.png, left, top });
     layout.push({ name, text: layer.text, left, top, width: layer.width, height: layer.height, maxWidth, maxHeight });
   }
-  await add("brand", "Netresearch", { left: 168, top: 51, maxWidth: 740, maxHeight: 38, font: FONTS.heading, size: 30 });
-  await add("marketplace", "Skills Marketplace", { left: 168, top: 96, maxWidth: 740, maxHeight: 30, font: FONTS.body, size: 22 });
-  await add("locale", card.locale.toUpperCase(), { left: 1084, top: 71, maxWidth: 52, maxHeight: 30, font: FONTS.body, size: 22 });
-  await add("category", card.category.toUpperCase(), { left: 88, top: 167, maxWidth: 856, maxHeight: 30, font: FONTS.body, size: 19, color: "#D8EFF0" });
-  await add("title", card.title, { left: 64, top: 218, maxWidth: 880, maxHeight: 176, font: FONTS.heading, size: 66, minSize: 48 });
-  await add("subtitle", card.subtitle, { left: 64, top: 423, maxWidth: 880, maxHeight: 104, font: FONTS.body, size: 26, color: "#E4F2F3" });
-  await add("address", "netresearch.github.io/claude-code-marketplace", { left: 64, top: 583, maxWidth: 1040, maxHeight: 25, font: FONTS.body, size: 17, color: "#D8EFF0" });
+  await add("marketplace", "Skills Marketplace", { left: 322, top: 60, maxWidth: 680, maxHeight: 34, font: FONTS.heading, size: 26 });
+  await add("locale", card.locale.toUpperCase(), { left: 1084, top: 62, maxWidth: 52, maxHeight: 30, font: FONTS.body, size: 22, color: INK_MUTED });
+  await add("category", card.category.toUpperCase(), { left: 88, top: 162, maxWidth: 856, maxHeight: 30, font: FONTS.body, size: 19, color: INK_MUTED });
+  await add("title", card.title, { left: 64, top: 218, maxWidth: 1000, maxHeight: 176, font: FONTS.heading, size: 66, minSize: 48 });
+  await add("subtitle", card.subtitle, { left: 64, top: 423, maxWidth: 1000, maxHeight: 104, font: FONTS.body, size: 26, color: INK_MUTED });
+  await add("address", "netresearch.github.io/claude-code-marketplace", { left: 64, top: 583, maxWidth: 1040, maxHeight: 25, font: FONTS.body, size: 17, color: INK_MUTED });
   return { png: await sharp(BACKGROUND).composite(overlays).png({ compressionLevel: 9 }).toBuffer(), layout };
 }
 
