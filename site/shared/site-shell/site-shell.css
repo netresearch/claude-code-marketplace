@@ -45,7 +45,8 @@ html[data-theme="dark"] .nr-shell {
 .nr-shell :is(a, summary, label, legend) { font: inherit; }
 .nr-shell svg { display: block; flex: none; }
 .nr-shell-logo { display: flex; flex: 0 0 48px; align-items: center; justify-content: center; width: 48px; height: 48px; border-radius: 10px; background: #fff; }
-.nr-shell-logo img { display: block; flex: none; width: 44px; height: 44px; max-width: none; margin: 0; padding: 0; border: 0; border-radius: 0; }
+/* The head fills its viewBox; scale it to the optical size of the former padded symbol without moving the 44px box. */
+.nr-shell-logo img { display: block; flex: none; width: 44px; height: 44px; max-width: none; margin: 0; padding: 0; border: 0; border-radius: 0; scale: 0.7; }
 .nr-shell-desktop { display: flex; align-items: center; gap: 4px; margin-right: auto; }
 .nr-shell-link, .nr-shell-menu-contact { display: flex; align-items: center; min-height: 48px; padding: 0 12px; border-radius: 10px; white-space: nowrap; overflow-wrap: normal; word-break: normal; }
 .nr-shell-link:hover, .nr-shell-menu-contact:hover { background: var(--nr-shell-tint); }
