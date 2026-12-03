@@ -106,8 +106,9 @@ const BACKGROUND = Buffer.from(`<svg xmlns="http://www.w3.org/2000/svg" width="1
 let logo;
 
 export async function renderCard(card) {
-  logo ||= sharp(LOGO).resize(84, 84).png().toBuffer();
-  const overlays = [{ input: await logo, left: 64, top: 44 }];
+  // The head fills its viewBox: fit it whole, at the share of the tile the site header gives it (30.8 of 48px).
+  logo ||= sharp(LOGO).resize(54, 54, { fit: "contain", background: { r: 0, g: 0, b: 0, alpha: 0 } }).png().toBuffer();
+  const overlays = [{ input: await logo, left: 79, top: 59 }];
   const layout = [];
   async function add(name, text, { left, top, maxWidth, maxHeight, font, size, minSize = size, color = "#FFFFFF" }) {
     const layer = await fitText(text, { font, size, minSize, width: maxWidth, height: maxHeight, color });
