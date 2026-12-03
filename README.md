@@ -1,5 +1,5 @@
 <!-- SPDX-License-Identifier: MIT -->
-<!-- SPDX-FileCopyrightText: Netresearch DTT GmbH -->
+<!-- SPDX-FileCopyrightText: Lufox Digital GmbH -->
 
 # Netresearch Agentic Skills Marketplace
 
@@ -213,6 +213,8 @@ A ruleset on `main` requires the DCO check, and branch protection of `main` requ
 
 What you can and cannot expect from this repository in terms of security, with its threat model: [docs/SECURITY-ASSURANCE.md](docs/SECURITY-ASSURANCE.md).
 
----
+## License
 
-**Maintained by:** [Netresearch DTT GmbH](https://www.netresearch.de), Leipzig
+Licensed under the [MIT License](LICENSE).
+
+Copyright (c) 2026 [Lufox Digital GmbH](https://www.lufox.de/)

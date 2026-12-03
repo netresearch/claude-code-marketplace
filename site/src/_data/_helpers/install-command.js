@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// SPDX-FileCopyrightText: Netresearch DTT GmbH
+// SPDX-FileCopyrightText: Lufox Digital GmbH
 // A present null is an intentional unavailable route, not a missing override.
 export function resolveInstallCommand(method, skill, marketplace, override) {
   if (override != null && (typeof override !== "object" || Array.isArray(override))) {

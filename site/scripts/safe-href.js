@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// SPDX-FileCopyrightText: Netresearch DTT GmbH
+// SPDX-FileCopyrightText: Lufox Digital GmbH
 /**
  * Allowlist for link targets taken from fetched README text: http(s), mailto,
  * absolute and relative paths, fragments. Anything else (`javascript:`,
