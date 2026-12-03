@@ -27,6 +27,21 @@
     });
   }
 
+  // ----- browser theme colour follows the site theme picker ---------------
+  // The two media-bound <meta name="theme-color"> tags are the no-JS fallback
+  // (system preference). With the shell's theme API, both follow the theme the
+  // visitor actually sees, also when the picker overrides the system setting.
+  if (window.nrSiteTheme && window.addEventListener) {
+    var syncThemeColor = function () {
+      var color = window.nrSiteTheme.effective === "dark" ? "#15171C" : "#FFFFFF";
+      document.querySelectorAll('meta[name="theme-color"]').forEach(function (meta) {
+        meta.setAttribute("content", color);
+      });
+    };
+    window.addEventListener("nr-theme-change", syncThemeColor);
+    syncThemeColor();
+  }
+
   // ----- install-method preference --------------------------------------
   var installSwitcher = document.querySelector("[data-install-mode-switcher]");
   if (installSwitcher) {
