@@ -1,5 +1,5 @@
 {
-  "source": "https://github.com/netresearch/netresearch.github.io/tree/24d58444b80e7a5d21634be64d4e048dd013b349/shared/site-shell",
+  "source": "https://github.com/netresearch/netresearch.github.io/tree/887e04bca047cd17c1152d58e09aea1882944c09/shared/site-shell",
   "imported_for": "Shared global and project navigation with a common landing-page header family.",
   "files": {
     ".gitignore": "862263fa1f46c20f0d1e4dac5ffcc75abd55c08211b2c3864c5f8764b9d87793",
@@ -7,7 +7,7 @@
     "page-navigation.html": "7bb3bcd86f137039b6c77afd5ba46697005b4681e7ab411daa94ee8d15c684ee",
     "render-site-shell.mjs": "d34c3757815428ae2c5c5f226e27fc4f4f9645f771c29035bc08ef69a4689859",
     "site-shell.copy.json": "2a3ce1f37f4caadff34f8b9737d42f9eb315eb03364d83636b59ce6496e6bf81",
-    "site-shell.css": "aa587fc402755561645a0a4453690fc2d3907db7b0e94ae11d057a125306700d",
+    "site-shell.css": "8278c51701dc5a72d03f6ad48fd4df8fbc30e19ce475ba18a6b3b5549da4fa3d",
     "site-shell.html": "73740c7d5ff8ba0e6c59a58fcf318e6cea955586a904ec72ade140bc015f103f",
     "site-shell.js": "c3453cb1b47ab92dd8014d0f4778ea21ef8fc4136c7f17193b0cee2e5bdd029b",
     "site_shell.py": "fc2c8b7c8d0687ac594e11fc5fdc7ca44a01852f4bbe84b5b787021ac46b1147",
