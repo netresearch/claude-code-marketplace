@@ -56,7 +56,7 @@ for (const dePath of dePages) {
 }
 
 const linkMismatches = [];
-const SITE_BASE = "https://netresearch.github.io/claude-code-marketplace";
+const SITE_BASE = "https://lufox-digital.github.io/claude-code-marketplace";
 
 function hrefToDiskPath(href) {
   let path = href.startsWith(SITE_BASE) ? href.slice(SITE_BASE.length) : href;

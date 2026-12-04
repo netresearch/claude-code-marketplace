@@ -14,7 +14,7 @@
       "Eine Bewertung von Projektsicherheit, Lieferketten-Kontrollen und Qualitätskriterien mit Empfehlungen für die ausgewählten Standards."
     ],
     "contextRequirements": [
-      "Die Voraussetzungen sind hier nicht gesondert zusammengefasst. [Werkzeuge und Projektzugriffe im Quell-README prüfen](https://github.com/netresearch/enterprise-readiness-skill#readme)."
+      "Die Voraussetzungen sind hier nicht gesondert zusammengefasst. [Werkzeuge und Projektzugriffe im Quell-README prüfen](https://github.com/lufox-digital/enterprise-readiness-skill#readme)."
     ],
     "provenance": {
       "reviewedAt": "2026-10-25",
@@ -129,7 +129,7 @@
       "Ein Konformitätsbericht zur Extension mit einer Übersicht und einer Maßnahmenliste für die durchgeführten Prüfungen."
     ],
     "contextRequirements": [
-      "Die Voraussetzungen sind hier nicht gesondert zusammengefasst. [Werkzeuge und Projektzugriffe im Quell-README prüfen](https://github.com/netresearch/typo3-conformance-skill#readme)."
+      "Die Voraussetzungen sind hier nicht gesondert zusammengefasst. [Werkzeuge und Projektzugriffe im Quell-README prüfen](https://github.com/lufox-digital/typo3-conformance-skill#readme)."
     ],
     "provenance": {
       "reviewedAt": "2026-10-25",
@@ -175,7 +175,7 @@
       "Eine kompakte AGENTS.md im Projektstamm und Regeln für Teilbereiche mit Befehlen und Konventionen aus den Projektmetadaten."
     ],
     "contextRequirements": [
-      "Die Voraussetzungen sind hier nicht gesondert zusammengefasst. [Werkzeuge und Projektzugriffe im Quell-README prüfen](https://github.com/netresearch/agent-rules-skill#readme)."
+      "Die Voraussetzungen sind hier nicht gesondert zusammengefasst. [Werkzeuge und Projektzugriffe im Quell-README prüfen](https://github.com/lufox-digital/agent-rules-skill#readme)."
     ],
     "provenance": {
       "reviewedAt": "2026-10-25",
@@ -197,7 +197,7 @@
       "Eine Bewertung der Harness-Konsistenz oder fehlende Projektartefakte wie ein AGENTS.md-Index, Dokumentation, Hooks und eine CI-Prüfung."
     ],
     "contextRequirements": [
-      "Die Voraussetzungen sind hier nicht gesondert zusammengefasst. [Werkzeuge und Projektzugriffe im Quell-README prüfen](https://github.com/netresearch/agent-harness-skill#readme)."
+      "Die Voraussetzungen sind hier nicht gesondert zusammengefasst. [Werkzeuge und Projektzugriffe im Quell-README prüfen](https://github.com/lufox-digital/agent-harness-skill#readme)."
     ],
     "provenance": {
       "reviewedAt": "2026-10-25",
@@ -242,7 +242,7 @@
       "Migrierter Extension-Code und angepasste Konfiguration sowie Ergebnisse von Scanner, statischer Analyse und Tests für das angestrebte TYPO3-Upgrade."
     ],
     "contextRequirements": [
-      "Die Voraussetzungen sind hier nicht gesondert zusammengefasst. [Werkzeuge und Projektzugriffe im Quell-README prüfen](https://github.com/netresearch/typo3-extension-upgrade-skill#readme)."
+      "Die Voraussetzungen sind hier nicht gesondert zusammengefasst. [Werkzeuge und Projektzugriffe im Quell-README prüfen](https://github.com/lufox-digital/typo3-extension-upgrade-skill#readme)."
     ],
     "provenance": {
       "reviewedAt": "2026-10-25",
@@ -264,7 +264,7 @@
       "Go-Service- oder Integrationscode und Tests für die gewählte Aufgabe mit Zeitplanung, Ausfallsicherheit, Docker oder LDAP."
     ],
     "contextRequirements": [
-      "Die Voraussetzungen sind hier nicht gesondert zusammengefasst. [Werkzeuge und Projektzugriffe im Quell-README prüfen](https://github.com/netresearch/go-development-skill#readme)."
+      "Die Voraussetzungen sind hier nicht gesondert zusammengefasst. [Werkzeuge und Projektzugriffe im Quell-README prüfen](https://github.com/lufox-digital/go-development-skill#readme)."
     ],
     "provenance": {
       "reviewedAt": "2026-10-25",
@@ -334,7 +334,7 @@
       "Sicherheitsbefunde mit Risikobewertung und Empfehlungen zur Behebung für den geprüften Code und die konfigurierten Prüfungen."
     ],
     "contextRequirements": [
-      "Die Voraussetzungen sind hier nicht gesondert zusammengefasst. [Werkzeuge und Projektzugriffe im Quell-README prüfen](https://github.com/netresearch/security-audit-skill#readme)."
+      "Die Voraussetzungen sind hier nicht gesondert zusammengefasst. [Werkzeuge und Projektzugriffe im Quell-README prüfen](https://github.com/lufox-digital/security-audit-skill#readme)."
     ],
     "provenance": {
       "reviewedAt": "2026-10-25",
@@ -356,7 +356,7 @@
       "CKEditor-5-Plugin-Code, YAML-RTE-Vorgaben oder Migrationsänderungen für die gewünschte TYPO3-Editor-Integration."
     ],
     "contextRequirements": [
-      "Die Voraussetzungen sind hier nicht gesondert zusammengefasst. [Werkzeuge und Projektzugriffe im Quell-README prüfen](https://github.com/netresearch/typo3-ckeditor5-skill#readme)."
+      "Die Voraussetzungen sind hier nicht gesondert zusammengefasst. [Werkzeuge und Projektzugriffe im Quell-README prüfen](https://github.com/lufox-digital/typo3-ckeditor5-skill#readme)."
     ],
     "provenance": {
       "reviewedAt": "2026-10-25",
@@ -378,7 +378,7 @@
       "Anpassungen an Branch-, Commit-, Hook- oder Pull-Request-Abläufen mit Review- und CI-Nachweisen für die beauftragte Git-Aufgabe."
     ],
     "contextRequirements": [
-      "Die Voraussetzungen sind hier nicht gesondert zusammengefasst. [Werkzeuge und Projektzugriffe im Quell-README prüfen](https://github.com/netresearch/git-workflow-skill#readme)."
+      "Die Voraussetzungen sind hier nicht gesondert zusammengefasst. [Werkzeuge und Projektzugriffe im Quell-README prüfen](https://github.com/lufox-digital/git-workflow-skill#readme)."
     ],
     "provenance": {
       "reviewedAt": "2026-10-25",
@@ -400,7 +400,7 @@
       "Eine GitHub-Repository-Konfiguration oder Änderungen an Issue- und Review-Abläufen für die gewünschte Plattformaufgabe."
     ],
     "contextRequirements": [
-      "Die Voraussetzungen sind hier nicht gesondert zusammengefasst. [Werkzeuge und Projektzugriffe im Quell-README prüfen](https://github.com/netresearch/github-project-skill#readme)."
+      "Die Voraussetzungen sind hier nicht gesondert zusammengefasst. [Werkzeuge und Projektzugriffe im Quell-README prüfen](https://github.com/lufox-digital/github-project-skill#readme)."
     ],
     "provenance": {
       "reviewedAt": "2026-10-25",
@@ -473,7 +473,7 @@
       "Jira-Suchergebnisse oder freigegebene Ticketänderungen mit Beschreibungen und Kommentaren im benötigten Jira-Wiki-Format."
     ],
     "contextRequirements": [
-      "Die Voraussetzungen sind hier nicht gesondert zusammengefasst. [Werkzeuge und Projektzugriffe im Quell-README prüfen](https://github.com/netresearch/jira-skill#readme)."
+      "Die Voraussetzungen sind hier nicht gesondert zusammengefasst. [Werkzeuge und Projektzugriffe im Quell-README prüfen](https://github.com/lufox-digital/jira-skill#readme)."
     ],
     "provenance": {
       "reviewedAt": "2026-10-25",
@@ -495,7 +495,7 @@
       "Aus Context7 abgerufene Bibliotheksdokumentation, eingegrenzt auf die gewünschte Bibliothek und das Thema."
     ],
     "contextRequirements": [
-      "Die Voraussetzungen sind hier nicht gesondert zusammengefasst. [Werkzeuge und Projektzugriffe im Quell-README prüfen](https://github.com/netresearch/context7-skill#readme)."
+      "Die Voraussetzungen sind hier nicht gesondert zusammengefasst. [Werkzeuge und Projektzugriffe im Quell-README prüfen](https://github.com/lufox-digital/context7-skill#readme)."
     ],
     "provenance": {
       "reviewedAt": "2026-10-25",
@@ -517,7 +517,7 @@
       "Abfragen, Transformationen oder Formatumwandlungen strukturierter Daten mit einem passenden Werkzeug für JSON, YAML, TOML, XML oder Tabellendaten."
     ],
     "contextRequirements": [
-      "Die Voraussetzungen sind hier nicht gesondert zusammengefasst. [Werkzeuge und Projektzugriffe im Quell-README prüfen](https://github.com/netresearch/data-tools-skill#readme)."
+      "Die Voraussetzungen sind hier nicht gesondert zusammengefasst. [Werkzeuge und Projektzugriffe im Quell-README prüfen](https://github.com/lufox-digital/data-tools-skill#readme)."
     ],
     "provenance": {
       "reviewedAt": "2026-10-25",
@@ -539,7 +539,7 @@
       "Eine Concourse-Pipeline- und Ressourcen-Konfiguration, Validierungsergebnisse oder eine Diagnose des gemeldeten Pipeline-Fehlers."
     ],
     "contextRequirements": [
-      "Die Voraussetzungen sind hier nicht gesondert zusammengefasst. [Werkzeuge und Projektzugriffe im Quell-README prüfen](https://github.com/netresearch/concourse-ci-skill#readme)."
+      "Die Voraussetzungen sind hier nicht gesondert zusammengefasst. [Werkzeuge und Projektzugriffe im Quell-README prüfen](https://github.com/lufox-digital/concourse-ci-skill#readme)."
     ],
     "provenance": {
       "reviewedAt": "2026-10-25",
@@ -561,7 +561,7 @@
       "Dockerfiles, Compose- oder Bake-Konfiguration und angepasste Container-Tests für die gewählte Build- oder Orchestrierungsaufgabe."
     ],
     "contextRequirements": [
-      "Die Voraussetzungen sind hier nicht gesondert zusammengefasst. [Werkzeuge und Projektzugriffe im Quell-README prüfen](https://github.com/netresearch/docker-development-skill#readme)."
+      "Die Voraussetzungen sind hier nicht gesondert zusammengefasst. [Werkzeuge und Projektzugriffe im Quell-README prüfen](https://github.com/lufox-digital/docker-development-skill#readme)."
     ],
     "provenance": {
       "reviewedAt": "2026-10-25",
@@ -583,7 +583,7 @@
       "Strukturierte Prüfergebnisse mit Status je Checkpoint und einer Übersicht erkannter Lücken. Die Aussage gilt für die tatsächlich ausgewerteten Checkpoints."
     ],
     "contextRequirements": [
-      "Die Voraussetzungen sind hier nicht gesondert zusammengefasst. [Werkzeuge und Projektzugriffe im Quell-README prüfen](https://github.com/netresearch/automated-assessment-skill#readme)."
+      "Die Voraussetzungen sind hier nicht gesondert zusammengefasst. [Werkzeuge und Projektzugriffe im Quell-README prüfen](https://github.com/lufox-digital/automated-assessment-skill#readme)."
     ],
     "provenance": {
       "reviewedAt": "2026-10-25",
@@ -605,7 +605,7 @@
       "Passende Code- oder Dateifundstellen, Suchergebnisse aus Dokumenten oder Code-Statistiken aus dem gewählten Suchwerkzeug."
     ],
     "contextRequirements": [
-      "Die Voraussetzungen sind hier nicht gesondert zusammengefasst. [Werkzeuge und Projektzugriffe im Quell-README prüfen](https://github.com/netresearch/file-search-skill#readme)."
+      "Die Voraussetzungen sind hier nicht gesondert zusammengefasst. [Werkzeuge und Projektzugriffe im Quell-README prüfen](https://github.com/lufox-digital/file-search-skill#readme)."
     ],
     "provenance": {
       "reviewedAt": "2026-10-25",
@@ -675,7 +675,7 @@
       "Änderungen an Projektkonfiguration, Templates, Infrastruktur oder Datenbankmigration sowie strukturelle und visuelle Prüfungen für den gewählten Upgrade-Umfang."
     ],
     "contextRequirements": [
-      "Die Voraussetzungen sind hier nicht gesondert zusammengefasst. [Werkzeuge und Projektzugriffe im Quell-README prüfen](https://github.com/netresearch/typo3-project-upgrade-skill#readme)."
+      "Die Voraussetzungen sind hier nicht gesondert zusammengefasst. [Werkzeuge und Projektzugriffe im Quell-README prüfen](https://github.com/lufox-digital/typo3-project-upgrade-skill#readme)."
     ],
     "provenance": {
       "reviewedAt": "2026-10-25",
@@ -766,7 +766,7 @@
       "Ein Pull Request zur Versionsänderung oder ein koordinierter Release mit signiertem Tag und CI-Veröffentlichung sowie Ergebnisse der Release-Statusprüfung für den gewählten Befehl."
     ],
     "contextRequirements": [
-      "Die Voraussetzungen sind hier nicht gesondert zusammengefasst. [Werkzeuge und Projektzugriffe im Quell-README prüfen](https://github.com/netresearch/github-release-skill#readme)."
+      "Die Voraussetzungen sind hier nicht gesondert zusammengefasst. [Werkzeuge und Projektzugriffe im Quell-README prüfen](https://github.com/lufox-digital/github-release-skill#readme)."
     ],
     "provenance": {
       "reviewedAt": "2026-10-25",
@@ -788,7 +788,7 @@
       "Überarbeiteter deutscher Fachtext mit eindeutigen Verweisen, passender Terminologie und den Konventionen der gewünschten Textart."
     ],
     "contextRequirements": [
-      "Die Voraussetzungen sind hier nicht gesondert zusammengefasst. [Werkzeuge und Projektzugriffe im Quell-README prüfen](https://github.com/netresearch/german-technical-writing-skill#readme)."
+      "Die Voraussetzungen sind hier nicht gesondert zusammengefasst. [Werkzeuge und Projektzugriffe im Quell-README prüfen](https://github.com/lufox-digital/german-technical-writing-skill#readme)."
     ],
     "provenance": {
       "reviewedAt": "2026-10-25",

@@ -1,5 +1,5 @@
 {
-  "source": "https://github.com/netresearch/netresearch.github.io/tree/887e04bca047cd17c1152d58e09aea1882944c09/shared/site-shell",
+  "source": "https://github.com/lufox-digital/lufox-digital.github.io/tree/887e04bca047cd17c1152d58e09aea1882944c09/shared/site-shell",
   "imported_for": "Shared global and project navigation with a common landing-page header family.",
   "files": {
     ".gitignore": "862263fa1f46c20f0d1e4dac5ffcc75abd55c08211b2c3864c5f8764b9d87793",

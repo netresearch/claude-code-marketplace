@@ -4,7 +4,7 @@
 # Marketplace Pages Site
 
 Eleventy 3.x source for the bilingual (EN/DE) GitHub Pages site at
-https://netresearch.github.io/claude-code-marketplace/ — the canonical
+https://lufox-digital.github.io/claude-code-marketplace/ — the canonical
 discovery and storytelling layer for this marketplace.
 
 All skill data is read from [`../.claude-plugin/marketplace.json`](../.claude-plugin/marketplace.json)
@@ -90,7 +90,7 @@ site/
 ## Boundaries
 
 - Never move or rename `.claude-plugin/marketplace.json` — it would break
-  `/plugin marketplace add netresearch/claude-code-marketplace`.
+  `/plugin marketplace add lufox-digital/claude-code-marketplace`.
 - Never hardcode skill data in templates; everything flows from
   `marketplace.json` + fetched READMEs.
 - No third-party scripts, no analytics, no external fonts, no cookies

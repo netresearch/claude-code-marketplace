@@ -4,12 +4,12 @@
 
 # AGENTS.md — Lufox Claude Code Marketplace
 
-Rules for coding agents editing **`netresearch/claude-code-marketplace`**.  
+Rules for coding agents editing **`lufox-digital/claude-code-marketplace`**.  
 They apply to marketplace maintenance only: catalog, landing pages, SEO presentation, cross-linking, and aggregation.
 
 **Precedence:** rules are additive — scoped files extend this root policy, and on conflict the **closest `AGENTS.md`** to the files you're changing wins. See the [scope index](#index-of-scoped-agentsmd) below.
 
-**Do not copy skill-repository quality rules here.** Those live in [`netresearch/skill-repo-skill`](https://github.com/netresearch/skill-repo-skill) (skill-repo skill). **Do not duplicate runtime instructions from individual `SKILL.md` files** — the marketplace describes *how skills are found and presented*, not how they execute.
+**Do not copy skill-repository quality rules here.** Those live in [`lufox-digital/skill-repo-skill`](https://github.com/lufox-digital/skill-repo-skill) (skill-repo skill). **Do not duplicate runtime instructions from individual `SKILL.md` files** — the marketplace describes *how skills are found and presented*, not how they execute.
 
 ---
 
@@ -73,7 +73,7 @@ Use **exactly one** of these values in `plugins[].category` — do not invent ne
 
 ## Value type (optional)
 
-`plugins[].value_type` is an **optional** classifier mapping a skill to the six-category value rubric from the skill value-gate program ([skill-repo-skill#143](https://github.com/netresearch/skill-repo-skill/issues/143)). Allowed values:
+`plugins[].value_type` is an **optional** classifier mapping a skill to the six-category value rubric from the skill value-gate program ([skill-repo-skill#143](https://github.com/lufox-digital/skill-repo-skill/issues/143)). Allowed values:
 
 `automation-script` · `org-convention` · `version-facts` · `failure-patterns` · `guardrail`
 
@@ -92,7 +92,7 @@ Marketplace-facing text **must**:
 - **Expose one indexable detail surface per skill** (unique heading + stable path; no duplicate canonical URLs for the same skill).
 - **Support internal linking** via Related Skills and use-case hubs (markdown links or generated link graph — implementation-specific).
 - **Stay snippet-friendly:** `plugins[].description` targets ≤ **300 characters** and is **hard-capped at 500**. `scripts/validate.sh` warns on the target and fails on the hard cap. Long-form content belongs on the dedicated landing or the source README — never copied into the marketplace description.
-- **No retired brand:** descriptions and author/owner names say Lufox, never "Netresearch" (the company's former name). `scripts/validate.sh` fails on the whole word in `description`, `metadata.description`, `owner.name` and each plugin's `description`, `author.name` and `owner.name`. URLs, repository paths and the marketplace name keep `netresearch` until the GitHub org is renamed.
+- **No retired brand:** descriptions and author/owner names say Lufox, never "Netresearch" (the company's former name). `scripts/validate.sh` fails on the whole word in `description`, `metadata.description`, `owner.name` and each plugin's `description`, `author.name` and `owner.name`. URLs and repository paths use `lufox-digital`; the marketplace name keeps `netresearch`.
 
 ---
 
@@ -122,7 +122,7 @@ A skill **must not** appear isolated in the marketplace. Every listed skill **mu
 
 The **marketplace repository SHOULD publish a GitHub Pages site** as the canonical public discovery and storytelling layer for Lufox Agent Skills — hub pages, per-slug landings, related-skills crosslinks, sitemaps, OpenGraph metadata.
 
-Individual **skill repositories MUST NOT enable GitHub Pages by default**. A skill repo may enable Pages only when the criteria in [`skill-repo-skill`/`references/repository-quality-rules.md`](https://github.com/netresearch/skill-repo-skill/blob/main/skills/skill-repo/references/repository-quality-rules.md) are satisfied (multi-page docs, gallery, generated reference, versioned docs, public reference implementation, methodology/assessment model, or a distinct SEO target the marketplace landing cannot cover).
+Individual **skill repositories MUST NOT enable GitHub Pages by default**. A skill repo may enable Pages only when the criteria in [`skill-repo-skill`/`references/repository-quality-rules.md`](https://github.com/lufox-digital/skill-repo-skill/blob/main/skills/skill-repo/references/repository-quality-rules.md) are satisfied (multi-page docs, gallery, generated reference, versioned docs, public reference implementation, methodology/assessment model, or a distinct SEO target the marketplace landing cannot cover).
 
 Mirroring rule: skill-specific metadata originates in the skill repository (`discovery.yaml` or README sections). The marketplace consumes it. Do not duplicate the same metadata across README, a skill-repo Pages site and the marketplace landing — pick one canonical surface per fact and link from the others.
 
@@ -155,9 +155,9 @@ Before completing a marketplace PR:
 
 ## Related references (outside this repo)
 
-- Skill repository structure and validation: **`netresearch/skill-repo-skill`**
+- Skill repository structure and validation: **`lufox-digital/skill-repo-skill`**
 - Do **not** move runtime behavior documentation into this marketplace; link to source repos instead.
-- **`netresearch/claude-code-marketplace-P`** is a private, byte-identical copy of this repository's `main`; the Claude organization marketplace reads it because it only accepts a private repository. `.github/workflows/sync-private-copy.yml` force-pushes `main` there after every push, with a write deploy key stored as `PRIVATE_COPY_DEPLOY_KEY` in the `private-copy` environment. Actions are disabled in the copy, so none of the copied workflows run there. Never commit to the copy directly; the next sync overwrites it.
+- **`lufox-digital/claude-code-marketplace-P`** is a private, byte-identical copy of this repository's `main`; the Claude organization marketplace reads it because it only accepts a private repository. `.github/workflows/sync-private-copy.yml` force-pushes `main` there after every push, with a write deploy key stored as `PRIVATE_COPY_DEPLOY_KEY` in the `private-copy` environment. Actions are disabled in the copy, so none of the copied workflows run there. Never commit to the copy directly; the next sync overwrites it.
 
 ## Index of scoped AGENTS.md
 
