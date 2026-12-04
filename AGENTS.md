@@ -92,6 +92,7 @@ Marketplace-facing text **must**:
 - **Expose one indexable detail surface per skill** (unique heading + stable path; no duplicate canonical URLs for the same skill).
 - **Support internal linking** via Related Skills and use-case hubs (markdown links or generated link graph — implementation-specific).
 - **Stay snippet-friendly:** `plugins[].description` targets ≤ **300 characters** and is **hard-capped at 500**. `scripts/validate.sh` warns on the target and fails on the hard cap. Long-form content belongs on the dedicated landing or the source README — never copied into the marketplace description.
+- **No retired brand:** descriptions and author/owner names say Lufox, never "Netresearch" (the company's former name). `scripts/validate.sh` fails on the whole word in `description`, `metadata.description`, `owner.name` and each plugin's `description`, `author.name` and `owner.name`. URLs, repository paths and the marketplace name keep `netresearch` until the GitHub org is renamed.
 
 ---
 
