@@ -1,7 +1,7 @@
 {
   "name": "netresearch-marketplace-site",
   "version": "0.1.0",
-  "description": "GitHub Pages storytelling site for the Netresearch Claude Code Marketplace.",
+  "description": "GitHub Pages storytelling site for the Lufox Claude Code Marketplace.",
   "private": true,
   "type": "module",
   "scripts": {

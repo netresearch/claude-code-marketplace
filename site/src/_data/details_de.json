@@ -450,7 +450,7 @@
     ],
     "contextRequirements": [
       "Für den Validator: Bash 4.3+ und Python 3.11+ im PATH.",
-      "Die Anleitung richtet sich an GitHub-Repositories mit Netresearch-Konventionen, getrennten Lizenzen und Composer-Typ ai-agent-skill.",
+      "Die Anleitung richtet sich an GitHub-Repositories mit Lufox-Konventionen, getrennten Lizenzen und Composer-Typ ai-agent-skill.",
       "Die CI-Einbindung verwendet die im Quell-Repository angebotenen wiederverwendbaren Workflows."
     ],
     "provenance": {

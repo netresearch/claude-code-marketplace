@@ -188,9 +188,9 @@ export default function () {
 
 function deriveUseCasesFromDescription(description) {
   // Marketplace descriptions are dense single paragraphs. Split on ". " into
-  // sentence-sized bullets and drop leading boilerplate ("By Netresearch.").
+  // sentence-sized bullets and drop leading boilerplate ("By Lufox.", formerly "By Netresearch.").
   return description
     .split(/(?<=[.!?])\s+/)
     .map((s) => s.trim().replace(/\.$/, ""))
-    .filter((s) => s.length > 8 && !/^by\s+netresearch/i.test(s));
+    .filter((s) => s.length > 8 && !/^by\s+(lufox|netresearch)\b/i.test(s));
 }

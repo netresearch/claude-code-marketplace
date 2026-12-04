@@ -1,7 +1,7 @@
 <!-- SPDX-License-Identifier: MIT -->
 <!-- SPDX-FileCopyrightText: Lufox Digital GmbH -->
 
-# Netresearch Agentic Skills Marketplace
+# Lufox Agentic Skills Marketplace
 
 > **You ship code. Your agent should know your stack.**
 
@@ -171,7 +171,7 @@ Commit both manifest files. The validator checks that the native catalog matches
 
 ## Internal Marketplace
 
-Netresearch also maintains an internal marketplace for proprietary skills:
+Lufox also maintains an internal marketplace for proprietary skills:
 
 ```bash
 /plugin marketplace add git@git.netresearch.de:coding-ai/marketplace.git

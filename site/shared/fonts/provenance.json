@@ -1,8 +1,8 @@
 {
-  "conversion": "TTFont(source, recalcBBoxes=False, recalcTimestamp=False); rename reserved primary display names to Netresearch OG Display; flavor=None; save(output, reorderTables=False)",
+  "conversion": "TTFont(source, recalcBBoxes=False, recalcTimestamp=False); rename the primary names of a font whose license reserves a name; flavor=None; save(output, reorderTables=False)",
   "tools": {
-    "fonttools": "4.60.1",
-    "brotli": "1.2.0"
+    "fonttools": "4.63.0",
+    "brotli": "1.2.1"
   },
   "checks": [
     "glyph order unchanged",
@@ -12,95 +12,103 @@
   ],
   "fonts": [
     {
-      "source": "../../src/assets/fonts/raleway-latin-700-normal.woff2",
-      "sourceSha256": "05844cd75b25917a8463edbffc9a952205d327775c54a6697745ababb14a10d7",
-      "output": "netresearch-og-display-bold.ttf",
-      "outputSha256": "3e886fc8f51bd1e62bcf2f3861bae57dd40bedaa666f05c14e7184910afa3f2b",
-      "license": "raleway-OFL.txt",
-      "licenseSha256": "7bda8fcb7cfe5a162bb615e16bf4f94c7ef78de6f82ee44d219bf24a013b7ba2",
+      "source": "../../src/assets/fonts/manrope-latin-700-normal.woff2",
+      "sourceSha256": "d2a12c85a831e4b5db341767d0347fa3d1361d22a1fcb3e361a16b6c90080f71",
+      "output": "manrope-latin-700-normal.ttf",
+      "outputSha256": "8ee6942852da7118a601ebb3c8f529964b4b202daf3d51ff33305640e2bb1a64",
+      "license": "manrope-OFL.txt",
+      "licenseSha256": "d826ab6583b12c26807d8716a545bdbbb672df04f48608a364ba9efdbe501c30",
+      "licenseSource": "src/assets/fonts/manrope-OFL.txt (the @fontsource/manrope package license)",
+      "attribution": "The Manrope Project Authors",
+      "reservedFontNames": [],
       "names": {
         "1": [
-          "Netresearch OG Display"
+          "Manrope ExtraLight"
         ],
         "2": [
           "Bold"
         ],
         "3": [
-          "Netresearch OG Display Bold;4.026"
+          "4.504;SHMI;ManropeExtraLight-Bold"
         ],
         "4": [
-          "Netresearch OG Display Bold"
+          "Manrope ExtraLight Bold"
         ],
         "6": [
-          "NetresearchOGDisplay-Bold"
+          "ManropeExtraLight-Bold"
         ]
       },
       "sourceNames": {
         "1": [
-          "Raleway Thin"
+          "Manrope ExtraLight"
         ],
         "2": [
           "Bold"
         ],
         "3": [
-          "4.026;NONE;RalewayThin-Bold"
+          "4.504;SHMI;ManropeExtraLight-Bold"
         ],
         "4": [
-          "Raleway Thin Bold"
+          "Manrope ExtraLight Bold"
         ],
         "6": [
-          "RalewayThin-Bold"
-        ]
-      },
-      "glyphCount": 276
-    },
-    {
-      "source": "../../src/assets/fonts/open-sans-latin-400-normal.woff2",
-      "sourceSha256": "0e44026ad31376af1b56593cd4acb4f353f8e8789c51759e18f64578e4ef296a",
-      "output": "open-sans-latin-400-normal.ttf",
-      "outputSha256": "3598d646a6b6bb64de2666ba41fc3113e97f1490b6d96a51cad805c83f9ed868",
-      "license": "open-sans-OFL.txt",
-      "licenseSha256": "9e7f12fafee50a9b4f7b3004c0fa58990805620d9debb0daf7f75de0d3ad5548",
-      "names": {
-        "1": [
-          "Open Sans"
-        ],
-        "2": [
-          "Regular"
-        ],
-        "3": [
-          "3.003;GOOG;OpenSans-Regular"
-        ],
-        "4": [
-          "Open Sans Regular"
-        ],
-        "6": [
-          "OpenSans-Regular"
-        ]
-      },
-      "sourceNames": {
-        "1": [
-          "Open Sans"
-        ],
-        "2": [
-          "Regular"
-        ],
-        "3": [
-          "3.003;GOOG;OpenSans-Regular"
-        ],
-        "4": [
-          "Open Sans Regular"
-        ],
-        "6": [
-          "OpenSans-Regular"
+          "ManropeExtraLight-Bold"
         ]
       },
       "glyphCount": 280
+    },
+    {
+      "source": "../../src/assets/fonts/ibm-plex-sans-latin-400-normal.woff2",
+      "sourceSha256": "3b646991d30055a93a4ecc499713d4347953a74a947ecab435ab72070cbdab0e",
+      "output": "lufox-og-text-regular.ttf",
+      "outputSha256": "12a04a17ca7fab454354a891accc74ffe8dbfe7118b10a5e4732dbe9904d87c4",
+      "license": "ibm-plex-sans-OFL.txt",
+      "licenseSha256": "7e6b2818edbd8f6a01ae80641cc8f16a51080d08fb4e532be3a0b6f74adb07da",
+      "licenseSource": "https://github.com/IBM/plex/blob/2d89ed6610c5e67b148f7bce6768e65c4abef979/LICENSE.txt",
+      "attribution": "IBM Corp.",
+      "reservedFontNames": [
+        "Plex"
+      ],
+      "names": {
+        "1": [
+          "Lufox OG Text"
+        ],
+        "2": [
+          "Regular"
+        ],
+        "3": [
+          "Lufox OG Text Regular;3.201"
+        ],
+        "4": [
+          "Lufox OG Text Regular"
+        ],
+        "6": [
+          "LufoxOGText-Regular"
+        ]
+      },
+      "sourceNames": {
+        "1": [
+          "IBM Plex Sans"
+        ],
+        "2": [
+          "Regular"
+        ],
+        "3": [
+          "3.201;IBM;IBMPlexSans-Regular"
+        ],
+        "4": [
+          "IBM Plex Sans Regular"
+        ],
+        "6": [
+          "IBMPlexSans-Regular"
+        ]
+      },
+      "glyphCount": 270
     }
   ],
   "reservedNamePolicy": {
-    "displayFamily": "Netresearch OG Display",
-    "reason": "The source license reserves Raleway. Equivalence to the committed Latin subset does not establish equivalence to the copyright holder's Original Version. The build derivative uses distinct primary names while preserving original attribution and OFL notices.",
+    "displayFamily": "Lufox OG Text",
+    "reason": "The IBM Plex license reserves the name Plex. Equivalence to the committed Latin subset does not establish equivalence to the copyright holder's Original Version. The build derivative uses distinct primary names while preserving original attribution and OFL notices. The Manrope license reserves no name, so its derivative keeps the source names.",
     "guidance": "https://openfontlicense.org/ofl-faq/",
     "sections": [
       "2.2",

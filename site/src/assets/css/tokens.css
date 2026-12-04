@@ -1,38 +1,48 @@
 /* SPDX-License-Identifier: MIT
  * SPDX-FileCopyrightText: Lufox Digital GmbH
+ * Lufox palette and fonts (lufox-branding skill, colors.md and typography.md).
  * Brand tokens are also inlined into main.css to retain one CSS payload.
  */
 :root {
   color-scheme: light;
-  --nr-primary: #2F99A4;
-  --nr-primary-fill: #15585E;
-  --nr-primary-text: #15585E;
-  --nr-primary-deep: #0A5057;
-  --nr-accent: #FF4D00;
-  --nr-accent-text: #9A2E00;
-  --nr-text: #585961;
-  --nr-text-aaa: #4D4F57;
+  --nr-primary: #2563EB;
+  --nr-primary-fill: #15171C;
+  --nr-primary-fill-hover: #3D4048;
+  --nr-primary-text: #15171C;
+  --nr-primary-deep: #15171C;
+  --nr-on-solid: #FFFFFF;
+  --nr-accent: #2563EB;
+  --nr-accent-text: #15171C;
+  --nr-text: #3D4048;
+  --nr-text-aaa: #15171C;
   --nr-bg: #FFFFFF;
-  --nr-bg-alt: #F5F5F5;
-  --nr-border: #CCCDCC;
-  --nr-border-strong: #8A8B93;
+  --nr-bg-alt: #F5F3EE;
+  --nr-bg-card: #FFFFFF;
+  --nr-bg-inset: #F5F3EE;
+  --nr-border: #15171C1F;
+  --nr-border-strong: #5F626A;
   --color-primary: var(--nr-primary);
-  --color-primary-rgb: 47, 153, 164;
+  --color-primary-rgb: 37, 99, 235;
   --color-primary-dark: var(--nr-primary-text);
   --color-primary-darker: var(--nr-primary-deep);
   --color-primary-fill: var(--nr-primary-fill);
+  --color-primary-fill-hover: var(--nr-primary-fill-hover);
+  --color-on-solid: var(--nr-on-solid);
   --color-accent: var(--nr-accent);
-  --color-accent-rgb: 255, 77, 0;
+  --color-accent-rgb: 37, 99, 235;
   --color-accent-dark: var(--nr-accent-text);
   --color-text-primary: var(--nr-text-aaa);
-  --color-text-secondary: var(--nr-text-aaa);
+  --color-text-secondary: var(--nr-text);
   --color-background: var(--nr-bg);
   --color-background-alt: var(--nr-bg-alt);
+  --color-surface-card: var(--nr-bg-card);
+  /* Code wells inside cards; differs from the card surface in both schemes. */
+  --color-surface-inset: var(--nr-bg-inset);
   --color-border: var(--nr-border-strong);
-  --color-border-light: #E5E5E5;
-  --color-focus: #15585E;
-  --font-headline: "Raleway", Arial, sans-serif;
-  --font-body: "Open Sans", Arial, sans-serif;
+  --color-border-light: #15171C1F;
+  --color-focus: #2563EB;
+  --font-headline: Manrope, "Helvetica Neue", Arial, sans-serif;
+  --font-body: "IBM Plex Sans", system-ui, sans-serif;
   --font-mono: ui-monospace, "SFMono-Regular", "Menlo", "Consolas", monospace;
   --font-size-xs: 0.875rem;
   --font-size-sm: 0.875rem;
@@ -52,36 +62,58 @@
   --spacing-xxl: 3rem;
   --spacing-3xl: 4rem;
   --spacing-4xl: 6rem;
-  --shadow-sm: 0 1px 2px rgb(0 0 0 / 4%), 0 6px 20px rgb(0 0 0 / 3%);
-  --shadow-md: 0 2px 6px rgb(0 0 0 / 5%), 0 12px 32px rgb(0 0 0 / 4%);
-  --shadow-lg: 0 6px 24px rgb(0 0 0 / 10%);
+  /* Lufox uses no drop shadows; the tokens stay so components need no edits. */
+  --shadow-sm: none;
+  --shadow-md: none;
+  --shadow-lg: none;
   --radius-sm: 10px;
   --radius-md: 16px;
   --radius-lg: 24px;
 }
 
-html[data-theme="dark"] {
-  color-scheme: dark;
-  --nr-primary-text: #7FD6E0;
-  --nr-primary-deep: #A1E2E8;
-  --nr-accent-text: #FFB28F;
-  --nr-text-aaa: #E8EDEF;
-  --nr-bg: #1A1A1A;
-  --nr-bg-alt: #242424;
-  --color-border-light: #3A3A3A;
-  --color-focus: #7FD6E0;
+/* Dark palette on screen only, so printing keeps the light palette. */
+@media screen {
+  html[data-theme="dark"] {
+    color-scheme: dark;
+    --nr-primary: #60A5FA;
+    --nr-primary-fill: #F5F3EE;
+    --nr-primary-fill-hover: #C5C7CC;
+    --nr-primary-text: #F5F3EE;
+    --nr-primary-deep: #F5F3EE;
+    --nr-on-solid: #15171C;
+    --nr-accent: #60A5FA;
+    --nr-accent-text: #F5F3EE;
+    --nr-text: #C5C7CC;
+    --nr-text-aaa: #F5F3EE;
+    --nr-bg: #15171C;
+    --nr-bg-alt: #1F2228;
+    --nr-bg-card: #1F2228;
+    --nr-bg-inset: #15171C;
+    --nr-border-strong: #9A9DA4;
+    --color-border-light: #F5F3EE29;
+    --color-focus: #60A5FA;
+  }
 }
 
-@media (prefers-color-scheme: dark) {
+@media screen and (prefers-color-scheme: dark) {
   html:not([data-theme="light"]) {
     color-scheme: dark;
-    --nr-primary-text: #7FD6E0;
-    --nr-primary-deep: #A1E2E8;
-    --nr-accent-text: #FFB28F;
-    --nr-text-aaa: #E8EDEF;
-    --nr-bg: #1A1A1A;
-    --nr-bg-alt: #242424;
-    --color-border-light: #3A3A3A;
-    --color-focus: #7FD6E0;
+    --nr-primary: #60A5FA;
+    --nr-primary-fill: #F5F3EE;
+    --nr-primary-fill-hover: #C5C7CC;
+    --nr-primary-text: #F5F3EE;
+    --nr-primary-deep: #F5F3EE;
+    --nr-on-solid: #15171C;
+    --nr-accent: #60A5FA;
+    --nr-accent-text: #F5F3EE;
+    --nr-text: #C5C7CC;
+    --nr-text-aaa: #F5F3EE;
+    --nr-bg: #15171C;
+    --nr-bg-alt: #1F2228;
+    --nr-bg-card: #1F2228;
+    --nr-bg-inset: #15171C;
+    --nr-border-strong: #9A9DA4;
+    --color-border-light: #F5F3EE29;
+    --color-focus: #60A5FA;
   }
 }

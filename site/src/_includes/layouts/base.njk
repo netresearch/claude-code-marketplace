@@ -7,7 +7,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{{ title or site.title }}</title>
     <meta name="description" content="{{ description or site.tagline }}" />
-    <meta name="theme-color" content="#2F99A4" />
+    <meta name="theme-color" content="#FFFFFF" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#15171C" media="(prefers-color-scheme: dark)" />
     <meta name="color-scheme" content="light dark" />
     {{ siteThemeBootstrapMarkup | safe }}
     {% if robots %}<meta name="robots" content="{{ robots }}" />{% endif %}
@@ -35,18 +36,17 @@
     <meta name="twitter:image:alt" content="{{ ogImageAlt or title or site.title }}" />
     <meta name="twitter:image" content="{{ site.url }}{{ (ogImage or '/assets/og/landing.png') | url }}" />
 
-    <link rel="icon" type="image/svg+xml" href="{{ '/assets/site-shell/lufox-symbol-only.svg' | url }}" />
+    <link rel="icon" type="image/svg+xml" href="{{ '/assets/img/favicon.svg' | url }}" />
     <link rel="stylesheet" href="{{ '/assets/css/main.css' | url }}" />
     <link rel="stylesheet" href="{{ '/assets/site-shell/site-shell.css' | url }}" />
     <link rel="preload" href="{{ '/assets/fonts/manrope-latin-700-normal.woff2' | url }}" as="font" type="font/woff2" crossorigin />
-    <link rel="preload" href="{{ '/assets/fonts/raleway-latin-700-normal.woff2' | url }}" as="font" type="font/woff2" crossorigin />
-    <link rel="preload" href="{{ '/assets/fonts/open-sans-latin-400-normal.woff2' | url }}" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="{{ '/assets/fonts/ibm-plex-sans-latin-400-normal.woff2' | url }}" as="font" type="font/woff2" crossorigin />
 
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
         "@type": "Organization",
-        "name": "Netresearch DTT GmbH",
+        "name": "Lufox Digital GmbH",
         "url": "{{ site.ownerUrl }}",
         "sameAs": [
           "https://github.com/netresearch",
@@ -61,7 +61,7 @@
     {% set isHome = page.url == ('/' ~ (lang or 'en') ~ '/') %}
     {% set enUrl = (page.url if lang == 'en' else hreflangAlternate.url) | url %}
     {% set deUrl = (page.url if lang == 'de' else hreflangAlternate.url) | url %}
-    {% set contactUrl = 'https://www.netresearch.de/kontakt/' if lang == 'de' else 'https://www.netresearch.de/en/contact/' %}
+    {% set contactUrl = 'https://www.lufox.de/kontakt/' if lang == 'de' else 'https://www.lufox.de/en/contact/' %}
     {{ {lang: lang, assetBase: '/assets/site-shell' | url, languageUrls: {en: enUrl, de: deUrl}, active: 'skills', contactHref: contactUrl} | renderSiteHeader | safe }}
     {{ {lang: lang, title: site.title, titleHref: homeUrl, links: [{href: homeUrl ~ '#skills', label: t.nav.skills}, {href: site.repoUrl, label: t.skill.viewSource}]} | renderPageNavigation | safe }}
 
@@ -70,7 +70,7 @@
     </main>
 
     <footer class="site-footer">
-      <p>{{ t.footer.maintained }} <a href="{{ site.ownerUrl }}">netresearch.de</a></p>
+      <p>{{ t.footer.maintained }} <a href="{{ site.ownerUrl }}">lufox.de</a></p>
       <p class="site-footer__meta">{{ t.footer.license }}</p>
       <p class="site-footer__badges">
         <a href="https://scorecard.dev/viewer/?uri=github.com/netresearch/claude-code-marketplace" rel="noopener">OpenSSF Scorecard</a>

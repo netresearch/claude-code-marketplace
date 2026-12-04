@@ -13,7 +13,7 @@ for (const lang of ["en", "de"]) {
       ? ["/de/", "/de/projekte/", "/modularer-ki-stack-page/", `${prefix}/de/`, "/maint/de/"]
       : ["/", "/projects/", "/modularer-ki-stack-page/en/", `${prefix}/en/`, "/maint/"];
     const expected = destinations.map(path => origin + path);
-    const contact = `https://www.netresearch.de${lang === "de" ? "/kontakt/" : "/en/contact/"}`;
+    const contact = `https://www.lufox.de${lang === "de" ? "/kontakt/" : "/en/contact/"}`;
     for (const suffix of ["", "skills/typo3-conformance/"]) {
       await page.goto(`${prefix}/${lang}/${suffix}`);
       for (const selector of [".nr-shell-desktop", ".nr-shell-menu-panel"]) {
@@ -142,15 +142,18 @@ test("theme choice changes page colors, survives a locale change and follows the
   await page.locator("[data-nr-theme-picker] > summary").click();
   await page.getByRole("radio", { name: "Dark", exact: true }).check();
   await expect(page.locator("html")).toHaveAttribute("data-theme", "dark");
-  await expect(page.locator("body")).toHaveCSS("background-color", "rgb(26, 26, 26)");
+  await expect(page.locator("body")).toHaveCSS("background-color", "rgb(21, 23, 28)");
+  // The browser colour follows the picker, not only the (light) system preference.
+  await expect.poll(() => page.locator('meta[name="theme-color"]').evaluateAll(metas => metas.map(meta => meta.content))).toEqual(["#15171C", "#15171C"]);
   await page.getByRole("link", { name: "DE – Deutsch", exact: true }).click();
   await expect(page).toHaveURL(new RegExp(`${prefix}/de/skills/typo3-conformance/$`));
   await expect(page.locator("html")).toHaveAttribute("data-theme-preference", "dark");
   await page.locator("[data-nr-theme-picker] > summary").click();
   await page.getByRole("radio", { name: "System", exact: true }).check();
   await expect(page.locator("body")).toHaveCSS("background-color", "rgb(255, 255, 255)");
+  await expect.poll(() => page.locator('meta[name="theme-color"]').evaluateAll(metas => metas.map(meta => meta.content))).toEqual(["#FFFFFF", "#FFFFFF"]);
   await page.emulateMedia({ colorScheme: "dark" });
-  await expect(page.locator("body")).toHaveCSS("background-color", "rgb(26, 26, 26)");
+  await expect(page.locator("body")).toHaveCSS("background-color", "rgb(21, 23, 28)");
 });
 
 test("an unavailable search index preserves the visible catalog and explains the error", async ({ page }) => {

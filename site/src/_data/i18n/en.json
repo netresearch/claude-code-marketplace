@@ -12,7 +12,7 @@
     "lead": "Browse skill packages for your stack. Compare prerequisites and install only what you need.",
     "primaryCta": "Copy registration command",
     "secondaryCta": "Browse skills",
-    "eyebrow": "Netresearch Agent Skills"
+    "eyebrow": "Lufox Agent Skills"
   },
   "problem": {
     "h2": "Your project needs more than generic code suggestions",
@@ -115,8 +115,8 @@
     "lead": "Browse skills for extensions, deployed projects, pipelines, reviews and documentation. Open a package to check its scope and installation requirements."
   },
   "story": {
-    "h2": "Built by Netresearch",
-    "body1": "Netresearch DTT GmbH develops and publishes Agent Skills for TYPO3, software engineering and team workflows. Each entry links to the repository that maintains its instructions and tools.",
+    "h2": "Built by Lufox",
+    "body1": "Lufox Digital GmbH develops and publishes Agent Skills for TYPO3, software engineering and team workflows. Each entry links to the repository that maintains its instructions and tools.",
     "body2": "The source README describes the package. Requirements, executable tools and installer support vary; check them before using a skill in your project."
   },
   "howItWorks": {
@@ -150,7 +150,7 @@
     }
   },
   "footer": {
-    "maintained": "Maintained by Netresearch DTT GmbH, Leipzig.",
+    "maintained": "Maintained by Lufox Digital GmbH, Leipzig.",
     "license": "Marketplace catalog: MIT. Skill licensing: see each source repository.",
     "licenseLink": "License",
     "commitsLink": "Latest commits"
@@ -193,7 +193,7 @@
     "requirementsCoverage": "Source documentation"
   },
   "notFound": {
-    "title": "Page not found — Netresearch Skills Marketplace",
+    "title": "Page not found — Lufox Skills Marketplace",
     "description": "This address does not exist. Browse the skills catalog in English or German.",
     "heading": "Page not found",
     "lead": "This address does not exist. Find a package in the skills catalog.",

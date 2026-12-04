@@ -2,7 +2,7 @@
 <!-- SPDX-FileCopyrightText: Lufox Digital GmbH -->
 <!-- Managed by agent: keep sections and order; edit content, not structure. Last updated: 2026-09-24 -->
 
-# AGENTS.md — Netresearch Claude Code Marketplace
+# AGENTS.md — Lufox Claude Code Marketplace
 
 Rules for coding agents editing **`netresearch/claude-code-marketplace`**.  
 They apply to marketplace maintenance only: catalog, landing pages, SEO presentation, cross-linking, and aggregation.
@@ -34,7 +34,7 @@ They apply to marketplace maintenance only: catalog, landing pages, SEO presenta
 
 ## Marketplace as canonical discovery hub
 
-- The Netresearch Claude Code Marketplace is the **canonical public discovery hub** for Netresearch Agent Skills distributed through this plugin.
+- The Lufox Claude Code Marketplace is the **canonical public discovery hub** for Lufox Agent Skills distributed through this plugin.
 - Every listed skill **must** have a **stable, publicly understandable** presentation (what problem it solves, for whom, how to install).
 - The marketplace **owns**: catalog structure, **categories**, **landing pages**, **installation paths**, **cross-links**, **Related Skills**, and **SEO-oriented listing copy** (titles, summaries, indexable detail pages).
 - The marketplace **does not** define runtime behavior of skills. Execution semantics, triggers, and procedural detail stay in each skill repo’s **`SKILL.md`** and referenced files.
@@ -119,7 +119,7 @@ A skill **must not** appear isolated in the marketplace. Every listed skill **mu
 
 ## GitHub Pages policy
 
-The **marketplace repository SHOULD publish a GitHub Pages site** as the canonical public discovery and storytelling layer for Netresearch Agent Skills — hub pages, per-slug landings, related-skills crosslinks, sitemaps, OpenGraph metadata.
+The **marketplace repository SHOULD publish a GitHub Pages site** as the canonical public discovery and storytelling layer for Lufox Agent Skills — hub pages, per-slug landings, related-skills crosslinks, sitemaps, OpenGraph metadata.
 
 Individual **skill repositories MUST NOT enable GitHub Pages by default**. A skill repo may enable Pages only when the criteria in [`skill-repo-skill`/`references/repository-quality-rules.md`](https://github.com/netresearch/skill-repo-skill/blob/main/skills/skill-repo/references/repository-quality-rules.md) are satisfied (multi-page docs, gallery, generated reference, versioned docs, public reference implementation, methodology/assessment model, or a distinct SEO target the marketplace landing cannot cover).
 

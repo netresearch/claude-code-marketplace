@@ -1,7 +1,7 @@
 {
   "name": "netresearch-claude-code-marketplace",
   "interface": {
-    "displayName": "Netresearch Agent Skills"
+    "displayName": "Lufox Agent Skills"
   },
   "plugins": [
     {
