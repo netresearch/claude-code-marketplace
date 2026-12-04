@@ -27,7 +27,7 @@ export default function () {
     name: data.name,
     description: data.description,
     owner: data.owner,
-    addCommand: `/plugin marketplace add netresearch/claude-code-marketplace`,
+    addCommand: `/plugin marketplace add lufox-digital/claude-code-marketplace`,
     count: data.plugins.length,
     categoryCounts,
   };

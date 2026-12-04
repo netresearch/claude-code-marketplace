@@ -3,16 +3,16 @@
 
 # Security assurance case — claude-code-marketplace
 
-This document states what a user can expect from this repository in terms of security, and argues why that expectation holds. Every claim names the file that implements it. Reporting a vulnerability: see the [security policy](https://github.com/netresearch/.github/blob/main/SECURITY.md).
+This document states what a user can expect from this repository in terms of security, and argues why that expectation holds. Every claim names the file that implements it. Reporting a vulnerability: see the [security policy](https://github.com/lufox-digital/.github/blob/main/SECURITY.md).
 
 ## What the repository ships
 
 | Part | Files | Runs where |
 | --- | --- | --- |
-| Marketplace catalogue | `.claude-plugin/marketplace.json` | Read by Claude Code after `/plugin marketplace add netresearch/claude-code-marketplace`; not executed |
+| Marketplace catalogue | `.claude-plugin/marketplace.json` | Read by Claude Code after `/plugin marketplace add lufox-digital/claude-code-marketplace`; not executed |
 | Catalogue validation | `scripts/validate.sh`, `scripts/overlap-report.py`, `.githooks/pre-commit` | In CI (`.github/workflows/validate.yml`) and on contributors' machines |
 | Discovery site generator | `site/` (Eleventy templates under `site/src/`, data layer under `site/src/_data/`, build scripts under `site/scripts/`) | In CI (`.github/workflows/pages.yml`) and on contributors' machines |
-| Discovery site | the static HTML, CSS, JavaScript, JSON and images built into `site/_site/` | Served by GitHub Pages at `https://netresearch.github.io/claude-code-marketplace/`, rendered in visitors' browsers |
+| Discovery site | the static HTML, CSS, JavaScript, JSON and images built into `site/_site/` | Served by GitHub Pages at `https://lufox-digital.github.io/claude-code-marketplace/`, rendered in visitors' browsers |
 
 The repository contains no skill code: each catalogue entry names a skill repository (`source.repo`), and Claude Code fetches the skill from there. The site has no server component, no user accounts and no cookies; its only form is the search field, whose search runs in the browser against the site's own index (`enhance.js`). The only data it keeps about a visitor is the chosen install mode, in the visitor's own browser (`localStorage` in `site/src/assets/js/enhance.js`).
 
@@ -27,8 +27,8 @@ The repository contains no skill code: each catalogue entry names a skill reposi
 
 ## Actors and trust boundaries
 
-- **Maintainers and contributors** change the catalogue, the site and the workflows through pull requests (see [Governance](https://github.com/netresearch/.github/blob/main/GOVERNANCE.md)). Data committed here is trusted: `marketplace.json`, the files under `site/src/_data/` (display names, German descriptions, install overrides, locale strings) and the templates.
-- **Skill repositories.** `site/scripts/fetch-readmes.js` fetches the README and the latest release of each of the 40 repositories that `marketplace.json` names — all of them under `github.com/netresearch/` — through the GitHub API (`@octokit/rest`). The README text crosses a trust boundary: it is written by whoever can change that repository, it is not reviewed here, and it is cached in `site/cache/skills-readme/` (not committed, `site/.gitignore`). `site/scripts/parse-readme.js` extracts sections from it by string matching; it does not execute or render the Markdown.
+- **Maintainers and contributors** change the catalogue, the site and the workflows through pull requests (see [Governance](https://github.com/lufox-digital/.github/blob/main/GOVERNANCE.md)). Data committed here is trusted: `marketplace.json`, the files under `site/src/_data/` (display names, German descriptions, install overrides, locale strings) and the templates.
+- **Skill repositories.** `site/scripts/fetch-readmes.js` fetches the README and the latest release of each of the 40 repositories that `marketplace.json` names — all of them under `github.com/lufox-digital/` — through the GitHub API (`@octokit/rest`). The README text crosses a trust boundary: it is written by whoever can change that repository, it is not reviewed here, and it is cached in `site/cache/skills-readme/` (not committed, `site/.gitignore`). `site/scripts/parse-readme.js` extracts sections from it by string matching; it does not execute or render the Markdown.
 - **GitHub API.** `fetch-readmes.js` authenticates with `GITHUB_TOKEN` from the environment when it is set and anonymously otherwise. In CI the token is the job's `GITHUB_TOKEN`, which the reusable build workflow exposes to the build phase and not to the dependency install (`expose-github-token: build` in `pages.yml`).
 - **Site visitors.** Visitors receive static files from GitHub Pages. The only script file is `site/src/assets/js/enhance.js`, loaded from the site itself, besides the inline locale redirect of the root page (`site/src/index.njk`). `enhance.js` fetches the site's own search index (`search-index.json`) and never inserts HTML: it sets text with `textContent`, toggles `hidden`, sets attributes and the search field's value, copies install commands to the clipboard, and remembers the chosen install mode in `localStorage`.
 - **Claude Code users.** Claude Code reads `marketplace.json` and installs the skill repositories it names. What a skill does is decided in its own repository.

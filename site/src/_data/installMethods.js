@@ -8,6 +8,12 @@
  * or renaming a method is one place. Order = display order in the
  * tablist and on the detail page.
  */
+// Composer package name (link text) and repository of the skill installer.
+const COMPOSER_PLUGIN_LINK = {
+  linkText: "netresearch/composer-agent-skill-plugin",
+  linkUrl: "https://github.com/lufox-digital/composer-agent-skill-plugin",
+};
+
 export default {
   default: "claude-code",
   methods: [
@@ -19,14 +25,14 @@ export default {
       },
       hint: {
         en: {
-          prerequisite: "First add the marketplace once in Claude Code: `/plugin marketplace add netresearch/claude-code-marketplace`.",
+          prerequisite: "First add the marketplace once in Claude Code: `/plugin marketplace add lufox-digital/claude-code-marketplace`.",
           text: "Then install the selected plugin. For setup and installation scopes, see",
           linkText: "Claude Code plugin setup",
           linkUrl: "https://code.claude.com/docs/en/discover-plugins#add-a-marketplace",
           suffix: "A plugin can include several skills and additional components.",
         },
         de: {
-          prerequisite: "Zuerst den Marketplace einmal in Claude Code hinzufügen: `/plugin marketplace add netresearch/claude-code-marketplace`.",
+          prerequisite: "Zuerst den Marketplace einmal in Claude Code hinzufügen: `/plugin marketplace add lufox-digital/claude-code-marketplace`.",
           text: "Danach das gewünschte Plugin installieren. Einrichtung und Geltungsbereich beschreibt die",
           linkText: "Claude-Code-Anleitung",
           linkUrl: "https://code.claude.com/docs/en/discover-plugins#add-a-marketplace",
@@ -74,15 +80,13 @@ export default {
         en: {
           prerequisite: "Allow the Composer skill installer to activate and approve skill registration when prompted.",
           text: "Requires",
-          linkText: "netresearch/composer-agent-skill-plugin",
-          linkUrl: "https://github.com/netresearch/composer-agent-skill-plugin",
+          ...COMPOSER_PLUGIN_LINK,
           suffix: "Discovers trusted skill packages and registers their instructions in AGENTS.md. Runtime tools may need separate setup.",
         },
         de: {
           prerequisite: "Den Composer-Skill-Installer aktivieren und die Skill-Einbindung auf Nachfrage freigeben.",
           text: "Setzt",
-          linkText: "netresearch/composer-agent-skill-plugin",
-          linkUrl: "https://github.com/netresearch/composer-agent-skill-plugin",
+          ...COMPOSER_PLUGIN_LINK,
           suffix: "voraus. Erkennt freigegebene Skill-Pakete und trägt ihre Anweisungen in AGENTS.md ein. Laufzeitwerkzeuge können eine eigene Einrichtung benötigen.",
         },
       },
@@ -102,15 +106,13 @@ export default {
         en: {
           prerequisite: "Install and activate netresearch/composer-agent-skill-plugin first; approve the selected source's skill registration.",
           text: "Provided by",
-          linkText: "netresearch/composer-agent-skill-plugin",
-          linkUrl: "https://github.com/netresearch/composer-agent-skill-plugin",
+          ...COMPOSER_PLUGIN_LINK,
           suffix: "Pins source repositories without a Packagist package and records them in `composer.skills.lock`. Runtime dependencies remain separate.",
         },
         de: {
           prerequisite: "Zuerst netresearch/composer-agent-skill-plugin installieren und aktivieren; die Skill-Einbindung der gewählten Quelle freigeben.",
           text: "Wird bereitgestellt von",
-          linkText: "netresearch/composer-agent-skill-plugin",
-          linkUrl: "https://github.com/netresearch/composer-agent-skill-plugin",
+          ...COMPOSER_PLUGIN_LINK,
           suffix: "Bezieht Quell-Repositories ohne Packagist-Paket und hält sie in composer.skills.lock fest. Laufzeitabhängigkeiten werden getrennt eingerichtet.",
         },
       },

@@ -22,11 +22,11 @@ test("the published PHP engine installs without activating Composer plugins", ()
     assert.ok(skill.installLinkLabel[language]);
     for (const { id } of methods.methods) {
       const hint = skill.installHints[id][language];
-      assert.equal(hint.linkUrl, "https://github.com/netresearch/php-ast-edit-skill/blob/main/docs/installation.md");
+      assert.equal(hint.linkUrl, "https://github.com/lufox-digital/php-ast-edit-skill/blob/main/docs/installation.md");
       assert.ok(hint.text && hint.linkText && hint.suffix);
     }
     assert.equal(skill.installHints["composer-require"][language].prerequisite, null);
-    assert.match(skill.installHints["claude-code"][language].prerequisite, /\/plugin marketplace add netresearch\/claude-code-marketplace/);
+    assert.match(skill.installHints["claude-code"][language].prerequisite, /\/plugin marketplace add lufox-digital\/claude-code-marketplace/);
     assert.match(skill.installHints.npx[language].prerequisite, /Node\.js 22\.20\+/);
   }
 });

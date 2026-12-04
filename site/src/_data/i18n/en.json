@@ -95,14 +95,14 @@
       },
       {
         "title": "composer-agent-skill-plugin",
-        "href": "https://github.com/netresearch/composer-agent-skill-plugin",
+        "href": "https://github.com/lufox-digital/composer-agent-skill-plugin",
         "external": true,
         "role": "PHP project integration",
         "body": "Discovers trusted skill packages or direct sources and registers their instructions in AGENTS.md."
       },
       {
         "title": "node-agent-skill-coordinator",
-        "href": "https://github.com/netresearch/node-agent-skill-coordinator",
+        "href": "https://github.com/lufox-digital/node-agent-skill-coordinator",
         "external": true,
         "role": "Node project integration",
         "body": "Discovers skills from npm dependencies and registers them in the project's AGENTS.md."
@@ -124,7 +124,7 @@
     "steps": [
       {
         "title": "1. Add the marketplace",
-        "code": "/plugin marketplace add netresearch/claude-code-marketplace"
+        "code": "/plugin marketplace add lufox-digital/claude-code-marketplace"
       },
       {
         "title": "2. Install a skill",
@@ -132,7 +132,7 @@
       },
       {
         "title": "Alternative: install instructions with npx",
-        "code": "npx skills add https://github.com/netresearch/typo3-conformance-skill --skill typo3-conformance"
+        "code": "npx skills add https://github.com/lufox-digital/typo3-conformance-skill --skill typo3-conformance"
       }
     ]
   },

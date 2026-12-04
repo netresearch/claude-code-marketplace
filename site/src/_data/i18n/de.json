@@ -95,14 +95,14 @@
       },
       {
         "title": "composer-agent-skill-plugin",
-        "href": "https://github.com/netresearch/composer-agent-skill-plugin",
+        "href": "https://github.com/lufox-digital/composer-agent-skill-plugin",
         "external": true,
         "role": "Einbindung in PHP-Projekte",
         "body": "Erkennt freigegebene Skill-Pakete oder direkte Quellen und trägt ihre Anweisungen in AGENTS.md ein."
       },
       {
         "title": "node-agent-skill-coordinator",
-        "href": "https://github.com/netresearch/node-agent-skill-coordinator",
+        "href": "https://github.com/lufox-digital/node-agent-skill-coordinator",
         "external": true,
         "role": "Einbindung in Node-Projekte",
         "body": "Findet Skills in npm-Abhängigkeiten und trägt sie in die AGENTS.md des Projekts ein."
@@ -124,7 +124,7 @@
     "steps": [
       {
         "title": "1. Marketplace in Claude Code hinzufügen",
-        "code": "/plugin marketplace add netresearch/claude-code-marketplace"
+        "code": "/plugin marketplace add lufox-digital/claude-code-marketplace"
       },
       {
         "title": "2. Gewünschtes Plugin installieren",
@@ -132,7 +132,7 @@
       },
       {
         "title": "Alternative: Skill mit npx installieren",
-        "code": "npx skills add https://github.com/netresearch/typo3-conformance-skill --skill typo3-conformance"
+        "code": "npx skills add https://github.com/lufox-digital/typo3-conformance-skill --skill typo3-conformance"
       }
     ]
   },
