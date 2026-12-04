@@ -8,7 +8,7 @@ const visibleCards = page => page.locator(".skill-card:not([hidden])");
 
 for (const lang of ["en", "de"]) {
   test(`global links preserve the selected language on catalog and detail pages (${lang})`, async ({ page }) => {
-    const origin = "https://lufox-digital.github.io";
+    const origin = "https://netresearch.github.io";
     const destinations = lang === "de"
       ? ["/de/", "/de/projekte/", "/modularer-ki-stack-page/", `${prefix}/de/`, "/maint/de/"]
       : ["/", "/projects/", "/modularer-ki-stack-page/en/", `${prefix}/en/`, "/maint/"];
@@ -108,7 +108,7 @@ for (const lang of ["en", "de"]) {
     await page.locator("[data-nr-mobile-menu] > summary").click();
     await expect(page.locator("[data-nr-mobile-menu]")).toHaveAttribute("open", "");
     await expect(page.locator("[data-nr-mobile-menu] nav")).toBeVisible();
-    await expect(page.locator(".nr-shell-menu-panel .nr-shell-link").filter({ hasText: /^Skills$/ })).toHaveAttribute("href", `https://lufox-digital.github.io${prefix}/${lang}/`);
+    await expect(page.locator(".nr-shell-menu-panel .nr-shell-link").filter({ hasText: /^Skills$/ })).toHaveAttribute("href", `https://netresearch.github.io${prefix}/${lang}/`);
     const width = await page.evaluate(() => ({ viewport: innerWidth, document: document.documentElement.scrollWidth }));
     expect(width.document).toBeLessThanOrEqual(width.viewport);
     await context.close();
