@@ -13,7 +13,7 @@
     "check:hreflang": "node scripts/check-hreflang.js",
     "check": "npm run check:categories && npm run check:orphans && npm run check:seo && npm run check:metadata && npm run test:unit",
     "test:visual": "playwright test",
-    "test:visual:update": "playwright test --update-snapshots",
+    "test:visual:update": "playwright test --update-snapshots=all",
     "prebuild": "npm run check:categories && npm run og:generate",
     "build:once": "eleventy",
     "build": "npm run build:once",
