@@ -14,7 +14,7 @@ permissions: {}
 
 jobs:
   dco:
-    uses: netresearch/.github/.github/workflows/dco.yml@main # NOSONAR — own-org reusable deliberately tracks main
+    uses: lufox-digital/.github/.github/workflows/dco.yml@main # NOSONAR — own-org reusable deliberately tracks main
     permissions:
       contents: read
       pull-requests: read

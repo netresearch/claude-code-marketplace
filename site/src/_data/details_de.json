@@ -18,7 +18,7 @@
     ],
     "provenance": {
       "reviewedAt": "2026-10-25",
-      "sourceUrl": "https://github.com/netresearch/enterprise-readiness-skill#readme",
+      "sourceUrl": "https://github.com/lufox-digital/enterprise-readiness-skill#readme",
       "sourceSnapshotSha256": "bf95aa64a344e13a8acaefd3ab7e71bda5f13bd3b6c1156373d2b71d0f058ecd",
       "basis": {
         "useCases": "Features, Usage",
@@ -41,7 +41,7 @@
     ],
     "provenance": {
       "reviewedAt": "2026-10-25",
-      "sourceUrl": "https://github.com/netresearch/typo3-docs-skill#readme",
+      "sourceUrl": "https://github.com/lufox-digital/typo3-docs-skill#readme",
       "sourceSnapshotSha256": "9866d1064500f4fc6f3e21cdcc79ffd48325bfaae8970086eab8a554e8955e08",
       "basis": {
         "useCases": "Overview, Features, Usage",
@@ -64,7 +64,7 @@
     ],
     "provenance": {
       "reviewedAt": "2026-10-25",
-      "sourceUrl": "https://github.com/netresearch/typo3-testing-skill#readme",
+      "sourceUrl": "https://github.com/lufox-digital/typo3-testing-skill#readme",
       "sourceSnapshotSha256": "11d9ef233edbfb6c80ad3206e5cf8cb9832645fbc1888a119aa7ffcc849d7eb4",
       "basis": {
         "useCases": "Features, Test Types",
@@ -88,7 +88,7 @@
     ],
     "provenance": {
       "reviewedAt": "2026-10-25",
-      "sourceUrl": "https://github.com/netresearch/typo3-ddev-skill#readme",
+      "sourceUrl": "https://github.com/lufox-digital/typo3-ddev-skill#readme",
       "sourceSnapshotSha256": "2c3463a26abd7226168961eb93b03521f35fcbdc39a25d84c9116a1f81bd496c",
       "basis": {
         "useCases": "Overview, Usage",
@@ -111,7 +111,7 @@
     ],
     "provenance": {
       "reviewedAt": "2026-10-25",
-      "sourceUrl": "https://github.com/netresearch/typo3-core-contributions-skill#readme",
+      "sourceUrl": "https://github.com/lufox-digital/typo3-core-contributions-skill#readme",
       "sourceSnapshotSha256": "3fac1df800e60af8540a5eeab8e7d6f968091f4fb430396fb09a158b9baa5396",
       "basis": {
         "useCases": "Overview, Features, Quick Start",
@@ -133,7 +133,7 @@
     ],
     "provenance": {
       "reviewedAt": "2026-10-25",
-      "sourceUrl": "https://github.com/netresearch/typo3-conformance-skill#readme",
+      "sourceUrl": "https://github.com/lufox-digital/typo3-conformance-skill#readme",
       "sourceSnapshotSha256": "12ab50d957c657f8ad46075970f0b5f6cab83e47f54ca2d71abd2dbd6800079a",
       "basis": {
         "useCases": "Overview, Features, Conformance Areas",
@@ -157,7 +157,7 @@
     ],
     "provenance": {
       "reviewedAt": "2026-10-25",
-      "sourceUrl": "https://github.com/netresearch/typo3-site-conformance-skill#readme",
+      "sourceUrl": "https://github.com/lufox-digital/typo3-site-conformance-skill#readme",
       "sourceSnapshotSha256": "e7fefa6074a87130ee6363558b7b09e81fde5cb4604ff536f31c9942ca784572",
       "basis": {
         "useCases": "Use when",
@@ -179,7 +179,7 @@
     ],
     "provenance": {
       "reviewedAt": "2026-10-25",
-      "sourceUrl": "https://github.com/netresearch/agent-rules-skill#readme",
+      "sourceUrl": "https://github.com/lufox-digital/agent-rules-skill#readme",
       "sourceSnapshotSha256": "b9f14e810ab50859a3a815a54f8481a10a4937c565b397d349aedf687cc8a16f",
       "basis": {
         "useCases": "Features, Usage",
@@ -201,7 +201,7 @@
     ],
     "provenance": {
       "reviewedAt": "2026-10-25",
-      "sourceUrl": "https://github.com/netresearch/agent-harness-skill#readme",
+      "sourceUrl": "https://github.com/lufox-digital/agent-harness-skill#readme",
       "sourceSnapshotSha256": "f3db402672291048814ce2f107e5e955d7dcac565a1b65b5d594927a6b038035",
       "basis": {
         "useCases": "What is Agent Harness?, Usage",
@@ -224,7 +224,7 @@
     ],
     "provenance": {
       "reviewedAt": "2026-10-25",
-      "sourceUrl": "https://github.com/netresearch/coding_agent_cli_toolset#readme",
+      "sourceUrl": "https://github.com/lufox-digital/coding_agent_cli_toolset#readme",
       "sourceSnapshotSha256": "e4a0fff67f9b35e22e992bc1033876b26b59db57864a6b2050e102f4028ffca4",
       "basis": {
         "useCases": "Primary Use Case: AI coding agent readiness, Claude Code plugin",
@@ -246,7 +246,7 @@
     ],
     "provenance": {
       "reviewedAt": "2026-10-25",
-      "sourceUrl": "https://github.com/netresearch/typo3-extension-upgrade-skill#readme",
+      "sourceUrl": "https://github.com/lufox-digital/typo3-extension-upgrade-skill#readme",
       "sourceSnapshotSha256": "e301cdcb3ea99df9d28a557c512b51c0b343b61fbdb847c32f169f23fce434c4",
       "basis": {
         "useCases": "Overview, Scope, Supported Upgrade Paths",
@@ -268,7 +268,7 @@
     ],
     "provenance": {
       "reviewedAt": "2026-10-25",
-      "sourceUrl": "https://github.com/netresearch/go-development-skill#readme",
+      "sourceUrl": "https://github.com/lufox-digital/go-development-skill#readme",
       "sourceSnapshotSha256": "76237bd19d70c569fdacf03bc9b56432d78dead0de69b9192982f537dd6bd063",
       "basis": {
         "useCases": "Features, Expertise Areas",
@@ -291,7 +291,7 @@
     ],
     "provenance": {
       "reviewedAt": "2026-10-25",
-      "sourceUrl": "https://github.com/netresearch/php-modernization-skill#readme",
+      "sourceUrl": "https://github.com/lufox-digital/php-modernization-skill#readme",
       "sourceSnapshotSha256": "09202aa5726b9d5f323324e490eedb0e1b207ddf67151bdd263e7d1f61e30b75",
       "basis": {
         "useCases": "Features, Agent Contract",
@@ -316,7 +316,7 @@
     ],
     "provenance": {
       "reviewedAt": "2026-10-25",
-      "sourceUrl": "https://github.com/netresearch/php-ast-edit-skill#readme",
+      "sourceUrl": "https://github.com/lufox-digital/php-ast-edit-skill#readme",
       "sourceSnapshotSha256": "1d1b0e0ab118fe1fb8d3191e6fa2d1e8e89f6ae88fbcb3aeb7bbef139e00f4d6",
       "basis": {
         "useCases": "Use when, Guarantees and limits",
@@ -338,7 +338,7 @@
     ],
     "provenance": {
       "reviewedAt": "2026-10-25",
-      "sourceUrl": "https://github.com/netresearch/security-audit-skill#readme",
+      "sourceUrl": "https://github.com/lufox-digital/security-audit-skill#readme",
       "sourceSnapshotSha256": "4faad34df452d3746efaaee9384ec6acec1be1b67149d160ce475c1f76d07ada",
       "basis": {
         "useCases": "Features, Expertise Areas",
@@ -360,7 +360,7 @@
     ],
     "provenance": {
       "reviewedAt": "2026-10-25",
-      "sourceUrl": "https://github.com/netresearch/typo3-ckeditor5-skill#readme",
+      "sourceUrl": "https://github.com/lufox-digital/typo3-ckeditor5-skill#readme",
       "sourceSnapshotSha256": "c686a7e90f11b918ec45f9b4b45a78188e9bea0e11b1a9af623ef3d15bfc6d2c",
       "basis": {
         "useCases": "Features, Expertise Areas",
@@ -382,7 +382,7 @@
     ],
     "provenance": {
       "reviewedAt": "2026-10-25",
-      "sourceUrl": "https://github.com/netresearch/git-workflow-skill#readme",
+      "sourceUrl": "https://github.com/lufox-digital/git-workflow-skill#readme",
       "sourceSnapshotSha256": "ebea632c1fbfcf2be43bdc582405dac38cf0a6f8a09e4839047d98017b9e9334",
       "basis": {
         "useCases": "Features, Expertise Areas",
@@ -404,7 +404,7 @@
     ],
     "provenance": {
       "reviewedAt": "2026-10-25",
-      "sourceUrl": "https://github.com/netresearch/github-project-skill#readme",
+      "sourceUrl": "https://github.com/lufox-digital/github-project-skill#readme",
       "sourceSnapshotSha256": "3e46c42ed8df61b35993fcf02d4e24e82e3939065e69b72e3f4d593fdce55454",
       "basis": {
         "useCases": "Scope Boundaries, Triggers, Workflows",
@@ -430,7 +430,7 @@
     ],
     "provenance": {
       "reviewedAt": "2026-10-25",
-      "sourceUrl": "https://github.com/netresearch/jujutsu-workflow-skill#readme",
+      "sourceUrl": "https://github.com/lufox-digital/jujutsu-workflow-skill#readme",
       "sourceSnapshotSha256": "6ee3660931fc5f91718464f9c48f87b1e82879627da5245dfb7309843a826130",
       "basis": {
         "useCases": "Use when",
@@ -455,7 +455,7 @@
     ],
     "provenance": {
       "reviewedAt": "2026-10-25",
-      "sourceUrl": "https://github.com/netresearch/skill-repo-skill#readme",
+      "sourceUrl": "https://github.com/lufox-digital/skill-repo-skill#readme",
       "sourceSnapshotSha256": "31f025d1953b4b264e94b5b6a58a25f2d7d8781921fdd2ef8868aa59d2aea7b5",
       "basis": {
         "useCases": "Use when",
@@ -477,7 +477,7 @@
     ],
     "provenance": {
       "reviewedAt": "2026-10-25",
-      "sourceUrl": "https://github.com/netresearch/jira-skill#readme",
+      "sourceUrl": "https://github.com/lufox-digital/jira-skill#readme",
       "sourceSnapshotSha256": "fc47d19c15022d7731045bff196d2c6db382551d876d6350212f0f7f5a0fb700",
       "basis": {
         "useCases": "Plugin Structure, Features, Quick Start",
@@ -499,7 +499,7 @@
     ],
     "provenance": {
       "reviewedAt": "2026-10-25",
-      "sourceUrl": "https://github.com/netresearch/context7-skill#readme",
+      "sourceUrl": "https://github.com/lufox-digital/context7-skill#readme",
       "sourceSnapshotSha256": "d46e4ec3c092242ed3a9dacf6ed924b769b3693a748c0a5dab6a82b53be9c300",
       "basis": {
         "useCases": "Features, Usage",
@@ -521,7 +521,7 @@
     ],
     "provenance": {
       "reviewedAt": "2026-10-25",
-      "sourceUrl": "https://github.com/netresearch/data-tools-skill#readme",
+      "sourceUrl": "https://github.com/lufox-digital/data-tools-skill#readme",
       "sourceSnapshotSha256": "5ba28401589c23d06f78837c74269281634d1870ca43194d5d39081e10347a86",
       "basis": {
         "useCases": "Tools Covered, Core Principle",
@@ -543,7 +543,7 @@
     ],
     "provenance": {
       "reviewedAt": "2026-10-25",
-      "sourceUrl": "https://github.com/netresearch/concourse-ci-skill#readme",
+      "sourceUrl": "https://github.com/lufox-digital/concourse-ci-skill#readme",
       "sourceSnapshotSha256": "48455d7b0a70f697f683e09148f8030e29939f759aef1f46b092c2c7ff5a8bc9",
       "basis": {
         "useCases": "Features, Key Topics Covered",
@@ -565,7 +565,7 @@
     ],
     "provenance": {
       "reviewedAt": "2026-10-25",
-      "sourceUrl": "https://github.com/netresearch/docker-development-skill#readme",
+      "sourceUrl": "https://github.com/lufox-digital/docker-development-skill#readme",
       "sourceSnapshotSha256": "5e35b54482756e4b6f70cc91d69cbb4bacf502f7aa8f586616a52d0d110345ff",
       "basis": {
         "useCases": "Features, Skills, Key Patterns",
@@ -587,7 +587,7 @@
     ],
     "provenance": {
       "reviewedAt": "2026-10-25",
-      "sourceUrl": "https://github.com/netresearch/automated-assessment-skill#readme",
+      "sourceUrl": "https://github.com/lufox-digital/automated-assessment-skill#readme",
       "sourceSnapshotSha256": "023323a60bd9c63947b03128ce68bcae73ebf0677a64278118a00e70896da3a4",
       "basis": {
         "useCases": "Why This Skill Exists, Usage, Adding Checkpoints to Skills",
@@ -609,7 +609,7 @@
     ],
     "provenance": {
       "reviewedAt": "2026-10-25",
-      "sourceUrl": "https://github.com/netresearch/file-search-skill#readme",
+      "sourceUrl": "https://github.com/lufox-digital/file-search-skill#readme",
       "sourceSnapshotSha256": "cd0e89c644fa5d5392ba3828bb3c796c5ebf7d295dd5103b8cf8df8a4224c29c",
       "basis": {
         "useCases": "Tools Covered, Key Principles",
@@ -632,7 +632,7 @@
     ],
     "provenance": {
       "reviewedAt": "2026-10-25",
-      "sourceUrl": "https://github.com/netresearch/matrix-skill#readme",
+      "sourceUrl": "https://github.com/lufox-digital/matrix-skill#readme",
       "sourceSnapshotSha256": "b9239231c8fe9f9dc048268a7a1b08252174289fef76fb1646ca382a21ff473e",
       "basis": {
         "useCases": "Introduction, matrix-communication — Features, matrix-administration — Features, matrix-announcement — Features",
@@ -657,7 +657,7 @@
     ],
     "provenance": {
       "reviewedAt": "2026-10-25",
-      "sourceUrl": "https://github.com/netresearch/typo3-typoscript-ref-skill#readme",
+      "sourceUrl": "https://github.com/lufox-digital/typo3-typoscript-ref-skill#readme",
       "sourceSnapshotSha256": "fd7775b2741be22bf9da1c363d3f722061eaedb27fdff259124c5adc2d67f73f",
       "basis": {
         "useCases": "Use when",
@@ -679,7 +679,7 @@
     ],
     "provenance": {
       "reviewedAt": "2026-10-25",
-      "sourceUrl": "https://github.com/netresearch/typo3-project-upgrade-skill#readme",
+      "sourceUrl": "https://github.com/lufox-digital/typo3-project-upgrade-skill#readme",
       "sourceSnapshotSha256": "882f14c622e07a515e16c9f6ee9f8e8adce526f0e41d469ef90fd437e0219685",
       "basis": {
         "useCases": "Scope, What It Covers",
@@ -702,7 +702,7 @@
     ],
     "provenance": {
       "reviewedAt": "2026-10-25",
-      "sourceUrl": "https://github.com/netresearch/orocommerce-skill#readme",
+      "sourceUrl": "https://github.com/lufox-digital/orocommerce-skill#readme",
       "sourceSnapshotSha256": "89bbf0923f2b9b4e3c7140e648a7091db6ce1f52d6d63cb5a7b6338c0be501d7",
       "basis": {
         "useCases": "Introduction, Skills",
@@ -725,7 +725,7 @@
     ],
     "provenance": {
       "reviewedAt": "2026-10-25",
-      "sourceUrl": "https://github.com/netresearch/typo3-a11y-skill#readme",
+      "sourceUrl": "https://github.com/lufox-digital/typo3-a11y-skill#readme",
       "sourceSnapshotSha256": "f7a266974cac3ef072812b10507b23cc47066259c03051e95aa593c7f2572bc0",
       "basis": {
         "useCases": "Introduction, References",
@@ -748,7 +748,7 @@
     ],
     "provenance": {
       "reviewedAt": "2026-10-25",
-      "sourceUrl": "https://github.com/netresearch/typo3-vite-skill#readme",
+      "sourceUrl": "https://github.com/lufox-digital/typo3-vite-skill#readme",
       "sourceSnapshotSha256": "ea5de37e242fa1197917b932b06ae1641072c02624894b903181a6d4e309837a",
       "basis": {
         "useCases": "Introduction, References",
@@ -770,7 +770,7 @@
     ],
     "provenance": {
       "reviewedAt": "2026-10-25",
-      "sourceUrl": "https://github.com/netresearch/github-release-skill#readme",
+      "sourceUrl": "https://github.com/lufox-digital/github-release-skill#readme",
       "sourceSnapshotSha256": "2fa90df09a91585d8ee24385e6b9f7611338e29d2765aadb03cc65cd246844e0",
       "basis": {
         "useCases": "Features, Commands, Installation",
@@ -792,7 +792,7 @@
     ],
     "provenance": {
       "reviewedAt": "2026-10-25",
-      "sourceUrl": "https://github.com/netresearch/german-technical-writing-skill#readme",
+      "sourceUrl": "https://github.com/lufox-digital/german-technical-writing-skill#readme",
       "sourceSnapshotSha256": "a1e65b6833576839528aa2a38714fbde8b335dedf122439055e3ebf9b4d11201",
       "basis": {
         "useCases": "Features, Usage",
@@ -815,7 +815,7 @@
     ],
     "provenance": {
       "reviewedAt": "2026-10-25",
-      "sourceUrl": "https://github.com/netresearch/peer-qa-review-skill#readme",
+      "sourceUrl": "https://github.com/lufox-digital/peer-qa-review-skill#readme",
       "sourceSnapshotSha256": "d894c2e1969073e0fa152fc9cbb8f81f7b1581639d4dd230b4bcf23db4663c6e",
       "basis": {
         "useCases": "What this skill is for",
@@ -838,7 +838,7 @@
     ],
     "provenance": {
       "reviewedAt": "2026-10-25",
-      "sourceUrl": "https://github.com/netresearch/markdown-to-pdf-skill#readme",
+      "sourceUrl": "https://github.com/lufox-digital/markdown-to-pdf-skill#readme",
       "sourceSnapshotSha256": "1e4569e769884436d17a851b35769f4b496aaa27fcc79de76a6dc59d486c857a",
       "basis": {
         "useCases": "Introduction, Usage, Branded output",
@@ -861,7 +861,7 @@
     ],
     "provenance": {
       "reviewedAt": "2026-10-25",
-      "sourceUrl": "https://github.com/netresearch/typo3-upgrade-effort-model-skill#readme",
+      "sourceUrl": "https://github.com/lufox-digital/typo3-upgrade-effort-model-skill#readme",
       "sourceSnapshotSha256": "432bfd078368fa253eb7d02659b9d3c189fd62696f801e399c6a6438f2d3f385",
       "basis": {
         "useCases": "What this skill does, Usage",
@@ -886,7 +886,7 @@
     ],
     "provenance": {
       "reviewedAt": "2026-10-25",
-      "sourceUrl": "https://github.com/netresearch/retro-skill#readme",
+      "sourceUrl": "https://github.com/lufox-digital/retro-skill#readme",
       "sourceSnapshotSha256": "2bf295a08e85b23bf1a8ecd4f45641589bd644d5a69c54e47941c1371c0fb328",
       "basis": {
         "useCases": "What it does, Usage — the six modes, How it stays safe",
@@ -912,7 +912,7 @@
     ],
     "provenance": {
       "reviewedAt": "2026-10-28",
-      "sourceUrl": "https://github.com/netresearch/formal-model-checking-skill/blob/8972bd5e2afafc3f1517daa081120a9ba8643ecb/README.md",
+      "sourceUrl": "https://github.com/lufox-digital/formal-model-checking-skill/blob/8972bd5e2afafc3f1517daa081120a9ba8643ecb/README.md",
       "sourceSnapshotSha256": "624a9677b374a1e0c46e0e4fc836ac4c6501d0a22ff97362ad6af7075cc31fb9",
       "basis": {
         "useCases": "Use when, Use cases",

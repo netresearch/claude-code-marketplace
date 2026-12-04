@@ -2,7 +2,7 @@
 # SPDX-FileCopyrightText: Lufox Digital GmbH
 name: Sync private copy
 
-# Force-pushes main to netresearch/claude-code-marketplace-P, the private copy
+# Force-pushes main to lufox-digital/claude-code-marketplace-P, the private copy
 # the Claude organization marketplace reads (it only accepts a private
 # repository). The copy is a byte-identical mirror of main; never commit to it
 # directly. Actions are disabled in the copy, so this workflow runs only here.
@@ -24,7 +24,7 @@ concurrency:
 
 jobs:
   sync:
-    if: github.repository == 'netresearch/claude-code-marketplace'
+    if: github.repository == 'lufox-digital/claude-code-marketplace'
     runs-on: ubuntu-latest
     environment: private-copy
     permissions:
@@ -51,5 +51,5 @@ jobs:
           # origin/main as fetched now, not GITHUB_SHA: a re-run of an older
           # run must not roll the copy back.
           sha=$(git rev-parse refs/remotes/origin/main)
-          git push --force git@github.com:netresearch/claude-code-marketplace-P.git "${sha}:refs/heads/main"
-          echo "Pushed ${sha} to netresearch/claude-code-marketplace-P main" >> "$GITHUB_STEP_SUMMARY"
+          git push --force git@github.com:lufox-digital/claude-code-marketplace-P.git "${sha}:refs/heads/main"
+          echo "Pushed ${sha} to lufox-digital/claude-code-marketplace-P main" >> "$GITHUB_STEP_SUMMARY"

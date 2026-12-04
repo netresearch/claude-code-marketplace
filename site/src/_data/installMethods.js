@@ -88,7 +88,8 @@ export default {
       },
       command(skill) {
         if (!skill.repo) return null;
-        return `composer require ${skill.repo}`;
+        // Packagist names keep the netresearch vendor; the GitHub organisation is lufox-digital.
+        return `composer require ${skill.repo.replace(/^lufox-digital\//, "netresearch/")}`;
       },
     },
     {
