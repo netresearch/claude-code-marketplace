@@ -122,6 +122,31 @@ if [ -n "$DUPE_DESC" ]; then
 fi
 echo "✓ Descriptions: present, ≤ 500 hard cap, unique (warnings printed for entries over the 300-char snippet target)"
 
+# Retired brand: the company is Lufox Digital GmbH (formerly Netresearch DTT
+# GmbH). Catalogue prose and author/owner names must not carry the old name.
+# Identifiers and URLs are exempt: the GitHub org, repositories and the
+# marketplace name ("netresearch-claude-code-marketplace") keep "netresearch"
+# until the org is renamed, so only these text fields are checked. "NR" is not
+# checked; it is part of plugin and package names (t3x-nr-*, nr-llm).
+RETIRED_BRAND=$(jq -r '
+    def retired: type == "string" and test("\\bnetresearch\\b"; "i");
+    [
+        (if (.description | retired) then "marketplace description" else empty end),
+        (if (.metadata.description? | retired) then "metadata.description" else empty end),
+        (if (.owner.name | retired) then "owner.name" else empty end),
+        (.plugins[] | . as $p
+            | (if ($p.description | retired) then "\($p.name): description" else empty end),
+              (if ($p.author.name? | retired) then "\($p.name): author.name" else empty end),
+              (if ($p.owner.name? | retired) then "\($p.name): owner.name" else empty end))
+    ] | join("\n")
+' "$MARKETPLACE")
+if [ -n "$RETIRED_BRAND" ]; then
+    echo "✗ Retired brand \"Netresearch\" in catalogue text (use Lufox; URLs and identifiers are exempt):"
+    printf '%s\n' "$RETIRED_BRAND" | sed 's/^/    /'
+    exit 1
+fi
+echo "✓ No retired brand name in catalogue descriptions or author/owner names"
+
 # README catalog row must exist for every plugin. The README uses Markdown
 # tables, so we require the slug to appear as a table cell ('| <slug> |')
 # to avoid false positives from substring matches elsewhere in prose or URLs.
