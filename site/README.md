@@ -65,19 +65,23 @@ site/
 │   ├── check-orphans.js      Required-fields validator (blocking)
 │   ├── check-categories.js   Category enum enforcement (blocking)
 │   ├── check-seo-copy.js     SEO copy lint (advisory)
-│   └── check-hreflang.js     EN↔DE pair consistency (blocking)
+│   ├── check-hreflang.js     EN↔DE pair consistency (blocking)
+│   └── safe-href.js          Link-target allowlist for README-derived links
 ├── src/
 │   ├── _data/                marketplace.js, skills.js (merge + related-skill derivation),
-│   │                         displayNames.json, descriptions_de.json, details_de.json,
-│   │                         outputs_en.json, i18n/, categories.js,
-│   │                         groups.js, overrides.json, searchIndex.js, site.json
-│   ├── _includes/            layouts/ (base, landing, skill) + partials/
+│   │                         skillsBySlug.js, displayNames.json, descriptions_de.json,
+│   │                         details_de.json, outputs_en.json, installMethods.js,
+│   │                         installOverrides.json, overrides.json, categories.js,
+│   │                         groups.js, valueTypes.js, searchIndex.js, site.json,
+│   │                         i18n/, _helpers/
+│   ├── _includes/            layouts/ (base, skill) + partials/
 │   ├── assets/               css/ (tokens + main), fonts/ (self-hosted WOFF2), img/, js/
-│   ├── en/, de/              Landing, per-skill detail pages (pagination), about, 404
+│   ├── en/, de/              Landing, search, per-skill detail pages (pagination), 404
 │   ├── index.njk             Root locale redirect (meta refresh + JS enhancement)
 │   ├── sitemap.xml.njk
-│   └── robots.txt
-└── tests/visual/             Playwright snapshots (landings + detail-page sample)
+│   └── robots.txt.njk
+├── shared/                   Site navigation, fonts and logo for social images (build inputs)
+└── tests/                    Unit tests (*.test.js) and Playwright specs and baselines (visual/)
 ```
 
 ## Quality gates (CI, blocking unless noted)

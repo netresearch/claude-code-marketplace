@@ -51,5 +51,5 @@ glyph outlines or metrics were edited, and the canonical public WOFF2 files are
 unchanged.
 
 The social images also use the Lufox horizontal logo
-`../logos/lufox_horizontal_schwarz-blau.svg`, a byte copy of the file of the same
-name in the lufox-branding skill (`assets/logos/`).
+`../logos/lufox_horizontal_schwarz-blau.svg`, an unmodified copy of the company's
+official logo file.

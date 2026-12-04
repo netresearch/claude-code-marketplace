@@ -17,7 +17,10 @@ build/deploy pipeline. Root [AGENTS.md](../../AGENTS.md) applies on top.
 | `validate.yml` | Marketplace catalog validation (`scripts/validate.sh`) plus an advisory, non-blocking overlap report (`scripts/overlap-report.py`) uploaded as a build artifact |
 | `security.yml` | Betterleaks secret scanning over the git history, SARIF uploaded to code scanning (job `betterleaks`), and dependency review on pull requests (job `dependency-review`), both via `netresearch/.github` reusable workflows |
 | `codeql.yml` | CodeQL analysis via the `netresearch/.github` reusable workflow (advanced setup). GitHub's **default setup must stay disabled** in repository settings — with it enabled, SARIF uploads from this workflow are refused |
-| `sync-private-copy.yml` | Force-pushes `main` to the private copy `netresearch/claude-code-marketplace-P` after every push (deploy key in the `private-copy` environment) |
+| `dco.yml` | Checks that every commit of a pull request carries a `Signed-off-by` line; the only required check on `main` |
+| `auto-merge-deps.yml` | Enables auto-merge for dependency-update pull requests via a reusable workflow; the only `pull_request_target` workflow, it does not check out the pull request |
+| `refresh-visual-snapshots.yml` | Manual dispatch: renders new Playwright baselines on CI and opens a pull request with them (see [../../site/AGENTS.md](../../site/AGENTS.md#visual-baselines)) |
+| `sync-private-copy.yml` | Force-pushes `main` to a private mirror that feeds Claude organization marketplaces, after every push to `main` and on manual dispatch |
 
 ## Commands
 

@@ -29,7 +29,7 @@ clones) only.
 
 - **Plausible/Matomo (cookieless)** — deferred: even cookieless analytics
   adds a third-party request and a privacy-policy surface; may be
-  revisited as an explicit user decision (listed under "ask first").
+  revisited only by an explicit maintainer decision.
 - **GA4** — rejected outright: consent banner required, heavy payload.
 
 ## Consequences

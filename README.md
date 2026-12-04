@@ -5,10 +5,10 @@
 
 > **You ship code. Your agent should know your stack.**
 
-41 curated catalog entries for TYPO3, PHP, Go, Docker, Jira, model checking, security, and documentation. Each entry points to a source package; some packages contain several Agent Skills. Instructions follow the Agent Skills format, while tools and client-specific components depend on the package and installer.
+40 curated catalog entries for TYPO3, PHP, Go, Docker, Jira, model checking, security, and documentation. Each entry points to a source package; some packages contain several Agent Skills. Instructions follow the Agent Skills format, while tools and client-specific components depend on the package and installer.
 
 [![Marketplace site](https://img.shields.io/badge/marketplace-lufox--digital.github.io-2F99A4)](https://lufox-digital.github.io/claude-code-marketplace/)
-[![Catalog entries](https://img.shields.io/badge/catalog_entries-41-2F99A4)](https://lufox-digital.github.io/claude-code-marketplace/en/#skills)
+[![Catalog entries](https://img.shields.io/badge/catalog_entries-40-2F99A4)](https://lufox-digital.github.io/claude-code-marketplace/en/#skills)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 [![OpenSSF Scorecard](https://api.securityscorecards.dev/projects/github.com/netresearch/claude-code-marketplace/badge)](https://scorecard.dev/viewer/?uri=github.com/netresearch/claude-code-marketplace)
 
@@ -169,19 +169,13 @@ Regenerate the ChatGPT/Codex catalog, then validate both catalogs:
 
 Commit both manifest files. The validator checks that the native catalog matches the canonical catalog after applying the documented package-name aliases, including categories, repository URLs and any source revision pins. Generation fails if aliases produce duplicate native plugin names.
 
-## Internal Marketplace
+## How updates reach users
 
-Lufox also maintains an internal marketplace for proprietary skills:
+A plugin appears in a client only after it has an entry in `.claude-plugin/marketplace.json`. The entries carry no `version` field and name no commit, so a new plugin version is released in the plugin's source repository, not in this catalog.
 
-```bash
-/plugin marketplace add git@git.netresearch.de:coding-ai/marketplace.git
-```
-
-## Organization sync
-
-The private copy `netresearch/claude-code-marketplace-P` feeds the Claude organization marketplace. A workflow force-pushes this repository's `main` there after every push, and an update of its `main` may start an organization plugin sync. The catalog carries no `version` fields, so each sync resolves every plugin to the current commit of its source.
-
-A change that lands only in a plugin's source repository therefore reaches organization members with the next sync, not before. To publish such changes, merge any pull request into this repository's `main`.
+- **Claude Code** computes a version for every installed plugin and updates when that version changes. The `version` field in the plugin's `plugin.json` counts first; without one, the commit of the source counts. To release a change, raise `version` in the source repository. A Git tag alone releases nothing. Users get the new version on the next update of the marketplace, by hand (`/plugin marketplace update`, `claude plugin update`) or by auto-update. See the [plugin loading reference](https://code.claude.com/docs/en/plugins/loading#versions-and-updates).
+- **Claude organization marketplaces** sync only when an owner selects **Re-sync**, or, with **Sync automatically** on, when someone pushes to the default branch of the marketplace repository. A change in a plugin's source repository starts no sync. Organization sync reads private repositories only, so a workflow mirrors this repository's `main` into a private repository (`.github/workflows/sync-private-copy.yml`). See [Roll out a plugin to your whole organization](https://claude.com/docs/plugins/org-rollout).
+- **ChatGPT workspaces** import the catalog once a day, or on **Sync now** (see the ChatGPT section above).
 
 ## Discover
 
