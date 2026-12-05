@@ -1,16 +1,16 @@
 {
-  "source": "https://github.com/lufox-digital/lufox-digital.github.io/tree/887e04bca047cd17c1152d58e09aea1882944c09/shared/site-shell",
+  "source": "https://github.com/lufox-digital/lufox-digital.github.io/tree/bc5f4d300ca25da74e1e2521fc6da6d493b3d020/shared/site-shell",
   "imported_for": "Shared global and project navigation with a common landing-page header family.",
   "files": {
     ".gitignore": "862263fa1f46c20f0d1e4dac5ffcc75abd55c08211b2c3864c5f8764b9d87793",
     "lufox-symbol-only.svg": "3cf5a29be124c48b0aea94c7f8f8a3c152063d1afff9b301e518dbc428bf083c",
     "page-navigation.html": "7bb3bcd86f137039b6c77afd5ba46697005b4681e7ab411daa94ee8d15c684ee",
-    "render-site-shell.mjs": "d34c3757815428ae2c5c5f226e27fc4f4f9645f771c29035bc08ef69a4689859",
+    "render-site-shell.mjs": "bd7d0c18644bde25225f0d35c7dab27a96b2c8a0a78e0f4f26013892f1a4d5fb",
     "site-shell.copy.json": "2a3ce1f37f4caadff34f8b9737d42f9eb315eb03364d83636b59ce6496e6bf81",
     "site-shell.css": "8278c51701dc5a72d03f6ad48fd4df8fbc30e19ce475ba18a6b3b5549da4fa3d",
     "site-shell.html": "73740c7d5ff8ba0e6c59a58fcf318e6cea955586a904ec72ade140bc015f103f",
     "site-shell.js": "c3453cb1b47ab92dd8014d0f4778ea21ef8fc4136c7f17193b0cee2e5bdd029b",
-    "site_shell.py": "fc2c8b7c8d0687ac594e11fc5fdc7ca44a01852f4bbe84b5b787021ac46b1147",
+    "site_shell.py": "157b8f6926614bd4784de2d2d36a1497db1b35123235359f7a33410abca79d92",
     "theme-bootstrap.js": "f564d8ae93f2130c238017642d601044e6f19f87b25f362b2286f69024d81ef9"
   }
 }
