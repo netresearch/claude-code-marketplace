@@ -10,7 +10,7 @@
 [![Marketplace site](https://img.shields.io/badge/marketplace-lufox--digital.github.io-2F99A4)](https://lufox-digital.github.io/claude-code-marketplace/)
 [![Catalog entries](https://img.shields.io/badge/catalog_entries-40-2F99A4)](https://lufox-digital.github.io/claude-code-marketplace/en/#skills)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
-[![OpenSSF Scorecard](https://api.securityscorecards.dev/projects/github.com/netresearch/claude-code-marketplace/badge)](https://scorecard.dev/viewer/?uri=github.com/netresearch/claude-code-marketplace)
+[![OpenSSF Scorecard](https://api.securityscorecards.dev/projects/github.com/lufox-digital/claude-code-marketplace/badge)](https://scorecard.dev/viewer/?uri=github.com/lufox-digital/claude-code-marketplace)
 
 **Browse the full catalog →** [lufox-digital.github.io/claude-code-marketplace](https://lufox-digital.github.io/claude-code-marketplace/) — per-skill detail pages, grouped by stack and category, in English and German.
 
