@@ -15,8 +15,8 @@ build/deploy pipeline. Root [AGENTS.md](../../AGENTS.md) applies on top.
 |------|---------|
 | `pages.yml` | Pages pipeline: build → compliance checks → Lighthouse → visual regression → deploy (push to main, PRs, weekly cron, dispatch) |
 | `validate.yml` | Marketplace catalog validation (`scripts/validate.sh`) plus an advisory, non-blocking overlap report (`scripts/overlap-report.py`) uploaded as a build artifact |
-| `security.yml` | Betterleaks secret scanning over the git history, SARIF uploaded to code scanning (job `betterleaks`), and dependency review on pull requests (job `dependency-review`), both via `netresearch/.github` reusable workflows |
-| `codeql.yml` | CodeQL analysis via the `netresearch/.github` reusable workflow (advanced setup). GitHub's **default setup must stay disabled** in repository settings — with it enabled, SARIF uploads from this workflow are refused |
+| `security.yml` | Betterleaks secret scanning over the git history, SARIF uploaded to code scanning (job `betterleaks`), and dependency review on pull requests (job `dependency-review`), both via `lufox-digital/.github` reusable workflows |
+| `codeql.yml` | CodeQL analysis via the `lufox-digital/.github` reusable workflow (advanced setup). GitHub's **default setup must stay disabled** in repository settings — with it enabled, SARIF uploads from this workflow are refused |
 | `dco.yml` | Checks that every commit of a pull request carries a `Signed-off-by` line; the only required check on `main` |
 | `auto-merge-deps.yml` | Enables auto-merge for dependency-update pull requests via a reusable workflow; the only `pull_request_target` workflow, it does not check out the pull request |
 | `refresh-visual-snapshots.yml` | Manual dispatch: renders new Playwright baselines on CI and opens a pull request with them (see [../../site/AGENTS.md](../../site/AGENTS.md#visual-baselines)) |
@@ -41,7 +41,7 @@ build/deploy pipeline. Root [AGENTS.md](../../AGENTS.md) applies on top.
   Verify the latest release via the API before pinning
   (`gh api repos/OWNER/ACTION/releases/latest`) — never copy SHAs from memory
   or other files.
-- First-party `netresearch/*` reusable workflows are referenced `@main`,
+- First-party `lufox-digital/*` reusable workflows are referenced `@main`,
   never SHA-pinned.
 - Never `secrets: inherit` when calling reusable workflows — pass each secret
   explicitly by name.
