@@ -154,7 +154,7 @@ Add an entry to `.claude-plugin/marketplace.json` (the canonical catalog):
   "description": "What it does and when to use it",
   "source": {
     "source": "github",
-    "repo": "netresearch/my-skill-repo"
+    "repo": "lufox-digital/my-skill-repo"
   },
   "category": "development"
 }
@@ -173,7 +173,7 @@ Commit both manifest files. The validator checks that the native catalog matches
 
 A plugin appears in a client only after it has an entry in `.claude-plugin/marketplace.json`. The entries carry no `version` field and name no commit, so a new plugin version is released in the plugin's source repository, not in this catalog.
 
-- **Claude Code** computes a version for every installed plugin and updates when that version changes. The `version` field in the plugin's `plugin.json` counts first; without one, the commit of the source counts. To release a change, raise `version` in the source repository. A Git tag alone releases nothing. Users get the new version on the next update of the marketplace, by hand (`/plugin marketplace update`, `claude plugin update`) or by auto-update. See the [plugin loading reference](https://code.claude.com/docs/en/plugins/loading#versions-and-updates).
+- **Claude Code** computes a version for every installed plugin and updates when that version changes. The `version` field in the plugin's `plugin.json` counts first; without one, the commit of the source counts. To release a change, raise `version` in the source repository. A Git tag alone releases nothing. Users get the new version on the next update of the marketplace, by hand (`/plugin marketplace update`, `claude plugin update <plugin>@<marketplace>`) or by auto-update. See the [plugin loading reference](https://code.claude.com/docs/en/plugins/loading#versions-and-updates).
 - **Claude organization marketplaces** sync only when an owner selects **Re-sync**, or, with **Sync automatically** on, when someone pushes to the default branch of the marketplace repository. A change in a plugin's source repository starts no sync. Organization sync reads private repositories only, so a workflow mirrors this repository's `main` into a private repository (`.github/workflows/sync-private-copy.yml`). See [Roll out a plugin to your whole organization](https://claude.com/docs/plugins/org-rollout).
 - **ChatGPT workspaces** import the catalog once a day, or on **Sync now** (see the ChatGPT section above).
 
