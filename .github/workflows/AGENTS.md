@@ -20,6 +20,7 @@ build/deploy pipeline. Root [AGENTS.md](../../AGENTS.md) applies on top.
 | `dco.yml` | Checks that every commit of a pull request carries a `Signed-off-by` line; the only required check on `main` |
 | `auto-merge-deps.yml` | Enables auto-merge for dependency-update pull requests via a reusable workflow; the only `pull_request_target` workflow, it does not check out the pull request |
 | `refresh-visual-snapshots.yml` | Manual dispatch: renders new Playwright baselines on CI and opens a pull request with them (see [../../site/AGENTS.md](../../site/AGENTS.md#visual-baselines)) |
+| `scorecard.yml` | OpenSSF Scorecard via the `lufox-digital/.github` reusable workflow on push to `main`, weekly and on dispatch; publishes the score that the README badge and the site footer link show, and uploads SARIF to code scanning |
 | `sync-private-copy.yml` | Force-pushes `main` to a private mirror that feeds Claude organization marketplaces, after every push to `main` and on manual dispatch |
 
 ## Commands

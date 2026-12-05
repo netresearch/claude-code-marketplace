@@ -1,0 +1,26 @@
+# SPDX-License-Identifier: MIT
+# SPDX-FileCopyrightText: Lufox Digital GmbH
+name: OpenSSF Scorecard
+
+# Scores the supply-chain posture (branch protection, pinned actions, token
+# permissions, ...) and publishes the result, which the README badge and the
+# site footer link show. Runs on default-branch push, weekly and on dispatch;
+# the SARIF goes to the code-scanning dashboard.
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '0 0 * * 0'
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  scorecard:
+    uses: lufox-digital/.github/.github/workflows/scorecard.yml@main
+    permissions:
+      contents: read
+      security-events: write
+      id-token: write
+      actions: read
