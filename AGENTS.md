@@ -1,6 +1,6 @@
 <!-- SPDX-License-Identifier: MIT -->
 <!-- SPDX-FileCopyrightText: Lufox Digital GmbH -->
-<!-- Managed by agent: keep sections and order; edit content, not structure. Last updated: 2026-09-24 -->
+<!-- Managed by agent: keep sections and order; edit content, not structure. Last updated: 2026-12-05 -->
 
 # AGENTS.md — Lufox Claude Code Marketplace
 
@@ -130,7 +130,7 @@ Mirroring rule: skill-specific metadata originates in the skill repository (`dis
 
 ## Known marketplace overrides
 
-Record intentional deviations from a source skill repo. Empty by default.
+Record intentional deviations from a source skill repo.
 
 | Slug | Field | Marketplace value | Reason | Decided |
 |---|---|---|---|---|
@@ -157,7 +157,8 @@ Before completing a marketplace PR:
 
 - Skill repository structure and validation: **`lufox-digital/skill-repo-skill`**
 - Do **not** move runtime behavior documentation into this marketplace; link to source repos instead.
-- **`lufox-digital/claude-code-marketplace-P`** is a private, byte-identical copy of this repository's `main`; the Claude organization marketplace reads it because it only accepts a private repository. `.github/workflows/sync-private-copy.yml` force-pushes `main` there after every push, with a write deploy key stored as `PRIVATE_COPY_DEPLOY_KEY` in the `private-copy` environment. Actions are disabled in the copy, so none of the copied workflows run there. Never commit to the copy directly; the next sync overwrites it.
+- A private, byte-identical mirror of this repository's `main` feeds Claude organization marketplaces, which read private repositories only. `.github/workflows/sync-private-copy.yml` force-pushes `main` there after every push. No workflow runs in the mirror. Never commit to the mirror directly, because the next sync overwrites it.
+- Plugin updates are released in each source repository, not here. The README section [How updates reach users](README.md#how-updates-reach-users) describes when each client picks them up.
 
 ## Index of scoped AGENTS.md
 

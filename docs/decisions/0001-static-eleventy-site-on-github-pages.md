@@ -34,7 +34,7 @@ Fonts (Raleway + Open Sans) are self-hosted WOFF2 subsets.
 - **JS-framework SSG (Next.js, Astro, …)** — rejected: runtime JS budget and
   Lighthouse targets favor a zero-runtime generator; no interactive
   requirements beyond copy-to-clipboard and search.
-- **Custom domain (`skills.netresearch.de`)** — rejected by explicit user
+- **Custom domain (a company subdomain)** — rejected by maintainer
   decision 2026-05-13; would add DNS + CNAME maintenance with no discovery
   benefit while the GitHub org URL carries trust.
 - **`gh-pages` branch deploy** — rejected in favor of the native
