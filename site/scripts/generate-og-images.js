@@ -119,7 +119,7 @@ export async function renderCard(card) {
   await add("category", card.category.toUpperCase(), { left: 88, top: 162, maxWidth: 856, maxHeight: 30, font: FONTS.body, size: 19, color: INK_MUTED });
   await add("title", card.title, { left: 64, top: 218, maxWidth: 1000, maxHeight: 176, font: FONTS.heading, size: 66, minSize: 48 });
   await add("subtitle", card.subtitle, { left: 64, top: 423, maxWidth: 1000, maxHeight: 104, font: FONTS.body, size: 26, color: INK_MUTED });
-  await add("address", "netresearch.github.io/claude-code-marketplace", { left: 64, top: 583, maxWidth: 1040, maxHeight: 25, font: FONTS.body, size: 17, color: INK_MUTED });
+  await add("address", "lufox-digital.github.io/claude-code-marketplace", { left: 64, top: 583, maxWidth: 1040, maxHeight: 25, font: FONTS.body, size: 17, color: INK_MUTED });
   return { png: await sharp(BACKGROUND).composite(overlays).png({ compressionLevel: 9 }).toBuffer(), layout };
 }
 
